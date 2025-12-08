@@ -1,0 +1,1152 @@
+"Notes"	"Year"	"Year Code"	"Five-Year Age Groups"	"Five-Year Age Groups Code"	"Single Race 6"	"Single Race 6 Code"	"Gender"	"Gender Code"	Deaths	Population	Crude Rate
+	"2018"	"2018"	"< 1 year"	"1"	"American Indian or Alaska Native"	"1002-5"	"Female"	"F"	0	30226	Unreliable
+	"2018"	"2018"	"< 1 year"	"1"	"American Indian or Alaska Native"	"1002-5"	"Male"	"M"	0	31493	Unreliable
+	"2018"	"2018"	"< 1 year"	"1"	"Asian"	"A"	"Female"	"F"	0	94923	Unreliable
+	"2018"	"2018"	"< 1 year"	"1"	"Asian"	"A"	"Male"	"M"	0	99970	Unreliable
+	"2018"	"2018"	"< 1 year"	"1"	"Black or African American"	"2054-5"	"Female"	"F"	0	287359	Unreliable
+	"2018"	"2018"	"< 1 year"	"1"	"Black or African American"	"2054-5"	"Male"	"M"	Suppressed	298273	Suppressed
+	"2018"	"2018"	"< 1 year"	"1"	"Native Hawaiian or Other Pacific Islander"	"NHOPI"	"Female"	"F"	0	5930	Unreliable
+	"2018"	"2018"	"< 1 year"	"1"	"Native Hawaiian or Other Pacific Islander"	"NHOPI"	"Male"	"M"	0	6199	Unreliable
+	"2018"	"2018"	"< 1 year"	"1"	"White"	"2106-3"	"Female"	"F"	Suppressed	1345441	Suppressed
+	"2018"	"2018"	"< 1 year"	"1"	"White"	"2106-3"	"Male"	"M"	Suppressed	1411708	Suppressed
+	"2018"	"2018"	"< 1 year"	"1"	"More than one race"	"M"	"Female"	"F"	0	115824	Unreliable
+	"2018"	"2018"	"< 1 year"	"1"	"More than one race"	"M"	"Male"	"M"	0	120862	Unreliable
+	"2018"	"2018"	"1-4 years"	"1-4"	"American Indian or Alaska Native"	"1002-5"	"Female"	"F"	0	125373	Unreliable
+	"2018"	"2018"	"1-4 years"	"1-4"	"American Indian or Alaska Native"	"1002-5"	"Male"	"M"	0	129810	Unreliable
+	"2018"	"2018"	"1-4 years"	"1-4"	"Asian"	"A"	"Female"	"F"	0	418929	Unreliable
+	"2018"	"2018"	"1-4 years"	"1-4"	"Asian"	"A"	"Male"	"M"	Suppressed	442170	Suppressed
+	"2018"	"2018"	"1-4 years"	"1-4"	"Black or African American"	"2054-5"	"Female"	"F"	13	1199447	Unreliable
+	"2018"	"2018"	"1-4 years"	"1-4"	"Black or African American"	"2054-5"	"Male"	"M"	13	1233325	Unreliable
+	"2018"	"2018"	"1-4 years"	"1-4"	"Native Hawaiian or Other Pacific Islander"	"NHOPI"	"Female"	"F"	0	24580	Unreliable
+	"2018"	"2018"	"1-4 years"	"1-4"	"Native Hawaiian or Other Pacific Islander"	"NHOPI"	"Male"	"M"	0	25435	Unreliable
+	"2018"	"2018"	"1-4 years"	"1-4"	"White"	"2106-3"	"Female"	"F"	10	5560394	Unreliable
+	"2018"	"2018"	"1-4 years"	"1-4"	"White"	"2106-3"	"Male"	"M"	15	5843546	Unreliable
+	"2018"	"2018"	"1-4 years"	"1-4"	"More than one race"	"M"	"Female"	"F"	Suppressed	469647	Suppressed
+	"2018"	"2018"	"1-4 years"	"1-4"	"More than one race"	"M"	"Male"	"M"	0	489411	Unreliable
+	"2018"	"2018"	"5-9 years"	"5-9"	"American Indian or Alaska Native"	"1002-5"	"Female"	"F"	0	158513	Unreliable
+	"2018"	"2018"	"5-9 years"	"5-9"	"American Indian or Alaska Native"	"1002-5"	"Male"	"M"	Suppressed	164088	Suppressed
+	"2018"	"2018"	"5-9 years"	"5-9"	"Asian"	"A"	"Female"	"F"	Suppressed	529102	Suppressed
+	"2018"	"2018"	"5-9 years"	"5-9"	"Asian"	"A"	"Male"	"M"	Suppressed	553968	Suppressed
+	"2018"	"2018"	"5-9 years"	"5-9"	"Black or African American"	"2054-5"	"Female"	"F"	13	1512842	Unreliable
+	"2018"	"2018"	"5-9 years"	"5-9"	"Black or African American"	"2054-5"	"Male"	"M"	12	1555056	Unreliable
+	"2018"	"2018"	"5-9 years"	"5-9"	"Native Hawaiian or Other Pacific Islander"	"NHOPI"	"Female"	"F"	0	29679	Unreliable
+	"2018"	"2018"	"5-9 years"	"5-9"	"Native Hawaiian or Other Pacific Islander"	"NHOPI"	"Male"	"M"	0	30657	Unreliable
+	"2018"	"2018"	"5-9 years"	"5-9"	"White"	"2106-3"	"Female"	"F"	14	7077370	Unreliable
+	"2018"	"2018"	"5-9 years"	"5-9"	"White"	"2106-3"	"Male"	"M"	13	7415557	Unreliable
+	"2018"	"2018"	"5-9 years"	"5-9"	"More than one race"	"M"	"Female"	"F"	Suppressed	572146	Suppressed
+	"2018"	"2018"	"5-9 years"	"5-9"	"More than one race"	"M"	"Male"	"M"	Suppressed	596664	Suppressed
+	"2018"	"2018"	"10-14 years"	"10-14"	"American Indian or Alaska Native"	"1002-5"	"Female"	"F"	0	164173	Unreliable
+	"2018"	"2018"	"10-14 years"	"10-14"	"American Indian or Alaska Native"	"1002-5"	"Male"	"M"	0	169971	Unreliable
+	"2018"	"2018"	"10-14 years"	"10-14"	"Asian"	"A"	"Female"	"F"	Suppressed	552329	Suppressed
+	"2018"	"2018"	"10-14 years"	"10-14"	"Asian"	"A"	"Male"	"M"	Suppressed	565103	Suppressed
+	"2018"	"2018"	"10-14 years"	"10-14"	"Black or African American"	"2054-5"	"Female"	"F"	19	1540203	Unreliable
+	"2018"	"2018"	"10-14 years"	"10-14"	"Black or African American"	"2054-5"	"Male"	"M"	32	1581788	2.0
+	"2018"	"2018"	"10-14 years"	"10-14"	"Native Hawaiian or Other Pacific Islander"	"NHOPI"	"Female"	"F"	0	30319	Unreliable
+	"2018"	"2018"	"10-14 years"	"10-14"	"Native Hawaiian or Other Pacific Islander"	"NHOPI"	"Male"	"M"	0	31140	Unreliable
+	"2018"	"2018"	"10-14 years"	"10-14"	"White"	"2106-3"	"Female"	"F"	26	7404300	0.4
+	"2018"	"2018"	"10-14 years"	"10-14"	"White"	"2106-3"	"Male"	"M"	48	7764980	0.6
+	"2018"	"2018"	"10-14 years"	"10-14"	"More than one race"	"M"	"Female"	"F"	Suppressed	529363	Suppressed
+	"2018"	"2018"	"10-14 years"	"10-14"	"More than one race"	"M"	"Male"	"M"	Suppressed	545858	Suppressed
+	"2018"	"2018"	"15-19 years"	"15-19"	"American Indian or Alaska Native"	"1002-5"	"Female"	"F"	Suppressed	159008	Suppressed
+	"2018"	"2018"	"15-19 years"	"15-19"	"American Indian or Alaska Native"	"1002-5"	"Male"	"M"	20	164914	12.1
+	"2018"	"2018"	"15-19 years"	"15-19"	"Asian"	"A"	"Female"	"F"	Suppressed	571890	Suppressed
+	"2018"	"2018"	"15-19 years"	"15-19"	"Asian"	"A"	"Male"	"M"	10	575722	Unreliable
+	"2018"	"2018"	"15-19 years"	"15-19"	"Black or African American"	"2054-5"	"Female"	"F"	97	1564616	6.2
+	"2018"	"2018"	"15-19 years"	"15-19"	"Black or African American"	"2054-5"	"Male"	"M"	923	1611091	57.3
+	"2018"	"2018"	"15-19 years"	"15-19"	"Native Hawaiian or Other Pacific Islander"	"NHOPI"	"Female"	"F"	Suppressed	28402	Suppressed
+	"2018"	"2018"	"15-19 years"	"15-19"	"Native Hawaiian or Other Pacific Islander"	"NHOPI"	"Male"	"M"	Suppressed	29747	Suppressed
+	"2018"	"2018"	"15-19 years"	"15-19"	"White"	"2106-3"	"Female"	"F"	71	7546949	0.9
+	"2018"	"2018"	"15-19 years"	"15-19"	"White"	"2106-3"	"Male"	"M"	408	7929505	5.1
+	"2018"	"2018"	"15-19 years"	"15-19"	"More than one race"	"M"	"Female"	"F"	10	451448	Unreliable
+	"2018"	"2018"	"15-19 years"	"15-19"	"More than one race"	"M"	"Male"	"M"	27	463929	5.8
+	"2018"	"2018"	"20-24 years"	"20-24"	"American Indian or Alaska Native"	"1002-5"	"Female"	"F"	Suppressed	159561	Suppressed
+	"2018"	"2018"	"20-24 years"	"20-24"	"American Indian or Alaska Native"	"1002-5"	"Male"	"M"	16	166062	Unreliable
+	"2018"	"2018"	"20-24 years"	"20-24"	"Asian"	"A"	"Female"	"F"	Suppressed	663434	Suppressed
+	"2018"	"2018"	"20-24 years"	"20-24"	"Asian"	"A"	"Male"	"M"	10	677528	Unreliable
+	"2018"	"2018"	"20-24 years"	"20-24"	"Black or African American"	"2054-5"	"Female"	"F"	169	1657650	10.2
+	"2018"	"2018"	"20-24 years"	"20-24"	"Black or African American"	"2054-5"	"Male"	"M"	1491	1707775	87.3
+	"2018"	"2018"	"20-24 years"	"20-24"	"Native Hawaiian or Other Pacific Islander"	"NHOPI"	"Female"	"F"	Suppressed	29504	Suppressed
+	"2018"	"2018"	"20-24 years"	"20-24"	"Native Hawaiian or Other Pacific Islander"	"NHOPI"	"Male"	"M"	Suppressed	31134	Suppressed
+	"2018"	"2018"	"20-24 years"	"20-24"	"White"	"2106-3"	"Female"	"F"	142	7758993	1.8
+	"2018"	"2018"	"20-24 years"	"20-24"	"White"	"2106-3"	"Male"	"M"	641	8205253	7.8
+	"2018"	"2018"	"20-24 years"	"20-24"	"More than one race"	"M"	"Female"	"F"	Suppressed	402890	Suppressed
+	"2018"	"2018"	"20-24 years"	"20-24"	"More than one race"	"M"	"Male"	"M"	35	413795	8.5
+	"2018"	"2018"	"25-29 years"	"25-29"	"American Indian or Alaska Native"	"1002-5"	"Female"	"F"	Suppressed	165794	Suppressed
+	"2018"	"2018"	"25-29 years"	"25-29"	"American Indian or Alaska Native"	"1002-5"	"Male"	"M"	23	180338	12.8
+	"2018"	"2018"	"25-29 years"	"25-29"	"Asian"	"A"	"Female"	"F"	Suppressed	836997	Suppressed
+	"2018"	"2018"	"25-29 years"	"25-29"	"Asian"	"A"	"Male"	"M"	19	819192	Unreliable
+	"2018"	"2018"	"25-29 years"	"25-29"	"Black or African American"	"2054-5"	"Female"	"F"	164	1854585	8.8
+	"2018"	"2018"	"25-29 years"	"25-29"	"Black or African American"	"2054-5"	"Male"	"M"	1494	1875859	79.6
+	"2018"	"2018"	"25-29 years"	"25-29"	"Native Hawaiian or Other Pacific Islander"	"NHOPI"	"Female"	"F"	Suppressed	33621	Suppressed
+	"2018"	"2018"	"25-29 years"	"25-29"	"Native Hawaiian or Other Pacific Islander"	"NHOPI"	"Male"	"M"	Suppressed	36529	Suppressed
+	"2018"	"2018"	"25-29 years"	"25-29"	"White"	"2106-3"	"Female"	"F"	133	8297949	1.6
+	"2018"	"2018"	"25-29 years"	"25-29"	"White"	"2106-3"	"Male"	"M"	583	8758571	6.7
+	"2018"	"2018"	"25-29 years"	"25-29"	"More than one race"	"M"	"Female"	"F"	Suppressed	353972	Suppressed
+	"2018"	"2018"	"25-29 years"	"25-29"	"More than one race"	"M"	"Male"	"M"	28	348349	8.0
+	"2018"	"2018"	"30-34 years"	"30-34"	"American Indian or Alaska Native"	"1002-5"	"Female"	"F"	Suppressed	147133	Suppressed
+	"2018"	"2018"	"30-34 years"	"30-34"	"American Indian or Alaska Native"	"1002-5"	"Male"	"M"	23	162462	14.2
+	"2018"	"2018"	"30-34 years"	"30-34"	"Asian"	"A"	"Female"	"F"	Suppressed	868548	Suppressed
+	"2018"	"2018"	"30-34 years"	"30-34"	"Asian"	"A"	"Male"	"M"	18	811890	Unreliable
+	"2018"	"2018"	"30-34 years"	"30-34"	"Black or African American"	"2054-5"	"Female"	"F"	133	1607398	8.3
+	"2018"	"2018"	"30-34 years"	"30-34"	"Black or African American"	"2054-5"	"Male"	"M"	1010	1536299	65.7
+	"2018"	"2018"	"30-34 years"	"30-34"	"Native Hawaiian or Other Pacific Islander"	"NHOPI"	"Female"	"F"	0	32956	Unreliable
+	"2018"	"2018"	"30-34 years"	"30-34"	"Native Hawaiian or Other Pacific Islander"	"NHOPI"	"Male"	"M"	Suppressed	36622	Suppressed
+	"2018"	"2018"	"30-34 years"	"30-34"	"White"	"2106-3"	"Female"	"F"	132	8005729	1.6
+	"2018"	"2018"	"30-34 years"	"30-34"	"White"	"2106-3"	"Male"	"M"	536	8381353	6.4
+	"2018"	"2018"	"30-34 years"	"30-34"	"More than one race"	"M"	"Female"	"F"	Suppressed	282383	Suppressed
+	"2018"	"2018"	"30-34 years"	"30-34"	"More than one race"	"M"	"Male"	"M"	10	263245	Unreliable
+	"2018"	"2018"	"35-39 years"	"35-39"	"American Indian or Alaska Native"	"1002-5"	"Female"	"F"	Suppressed	141379	Suppressed
+	"2018"	"2018"	"35-39 years"	"35-39"	"American Indian or Alaska Native"	"1002-5"	"Male"	"M"	21	152219	13.8
+	"2018"	"2018"	"35-39 years"	"35-39"	"Asian"	"A"	"Female"	"F"	Suppressed	850855	Suppressed
+	"2018"	"2018"	"35-39 years"	"35-39"	"Asian"	"A"	"Male"	"M"	10	755996	Unreliable
+	"2018"	"2018"	"35-39 years"	"35-39"	"Black or African American"	"2054-5"	"Female"	"F"	104	1559292	6.7
+	"2018"	"2018"	"35-39 years"	"35-39"	"Black or African American"	"2054-5"	"Male"	"M"	735	1425375	51.6
+	"2018"	"2018"	"35-39 years"	"35-39"	"Native Hawaiian or Other Pacific Islander"	"NHOPI"	"Female"	"F"	0	31379	Unreliable
+	"2018"	"2018"	"35-39 years"	"35-39"	"Native Hawaiian or Other Pacific Islander"	"NHOPI"	"Male"	"M"	Suppressed	34541	Suppressed
+	"2018"	"2018"	"35-39 years"	"35-39"	"White"	"2106-3"	"Female"	"F"	132	7938130	1.7
+	"2018"	"2018"	"35-39 years"	"35-39"	"White"	"2106-3"	"Male"	"M"	490	8190883	6.0
+	"2018"	"2018"	"35-39 years"	"35-39"	"More than one race"	"M"	"Female"	"F"	Suppressed	252362	Suppressed
+	"2018"	"2018"	"35-39 years"	"35-39"	"More than one race"	"M"	"Male"	"M"	17	231176	Unreliable
+	"2018"	"2018"	"40-44 years"	"40-44"	"American Indian or Alaska Native"	"1002-5"	"Female"	"F"	Suppressed	127978	Suppressed
+	"2018"	"2018"	"40-44 years"	"40-44"	"American Indian or Alaska Native"	"1002-5"	"Male"	"M"	Suppressed	134652	Suppressed
+	"2018"	"2018"	"40-44 years"	"40-44"	"Asian"	"A"	"Female"	"F"	Suppressed	788061	Suppressed
+	"2018"	"2018"	"40-44 years"	"40-44"	"Asian"	"A"	"Male"	"M"	Suppressed	689229	Suppressed
+	"2018"	"2018"	"40-44 years"	"40-44"	"Black or African American"	"2054-5"	"Female"	"F"	60	1415876	4.2
+	"2018"	"2018"	"40-44 years"	"40-44"	"Black or African American"	"2054-5"	"Male"	"M"	507	1259167	40.3
+	"2018"	"2018"	"40-44 years"	"40-44"	"Native Hawaiian or Other Pacific Islander"	"NHOPI"	"Female"	"F"	0	26262	Unreliable
+	"2018"	"2018"	"40-44 years"	"40-44"	"Native Hawaiian or Other Pacific Islander"	"NHOPI"	"Male"	"M"	Suppressed	28021	Suppressed
+	"2018"	"2018"	"40-44 years"	"40-44"	"White"	"2106-3"	"Female"	"F"	108	7352455	1.5
+	"2018"	"2018"	"40-44 years"	"40-44"	"White"	"2106-3"	"Male"	"M"	338	7499322	4.5
+	"2018"	"2018"	"40-44 years"	"40-44"	"More than one race"	"M"	"Female"	"F"	Suppressed	206259	Suppressed
+	"2018"	"2018"	"40-44 years"	"40-44"	"More than one race"	"M"	"Male"	"M"	Suppressed	187019	Suppressed
+	"2018"	"2018"	"45-49 years"	"45-49"	"American Indian or Alaska Native"	"1002-5"	"Female"	"F"	Suppressed	125589	Suppressed
+	"2018"	"2018"	"45-49 years"	"45-49"	"American Indian or Alaska Native"	"1002-5"	"Male"	"M"	Suppressed	129287	Suppressed
+	"2018"	"2018"	"45-49 years"	"45-49"	"Asian"	"A"	"Female"	"F"	Suppressed	760443	Suppressed
+	"2018"	"2018"	"45-49 years"	"45-49"	"Asian"	"A"	"Male"	"M"	15	665784	Unreliable
+	"2018"	"2018"	"45-49 years"	"45-49"	"Black or African American"	"2054-5"	"Female"	"F"	49	1459563	3.4
+	"2018"	"2018"	"45-49 years"	"45-49"	"Black or African American"	"2054-5"	"Male"	"M"	297	1287771	23.1
+	"2018"	"2018"	"45-49 years"	"45-49"	"Native Hawaiian or Other Pacific Islander"	"NHOPI"	"Female"	"F"	0	24536	Unreliable
+	"2018"	"2018"	"45-49 years"	"45-49"	"Native Hawaiian or Other Pacific Islander"	"NHOPI"	"Male"	"M"	0	24975	Unreliable
+	"2018"	"2018"	"45-49 years"	"45-49"	"White"	"2106-3"	"Female"	"F"	105	7929178	1.3
+	"2018"	"2018"	"45-49 years"	"45-49"	"White"	"2106-3"	"Male"	"M"	301	7990289	3.8
+	"2018"	"2018"	"45-49 years"	"45-49"	"More than one race"	"M"	"Female"	"F"	Suppressed	183831	Suppressed
+	"2018"	"2018"	"45-49 years"	"45-49"	"More than one race"	"M"	"Male"	"M"	Suppressed	165889	Suppressed
+	"2018"	"2018"	"50-54 years"	"50-54"	"American Indian or Alaska Native"	"1002-5"	"Female"	"F"	Suppressed	121450	Suppressed
+	"2018"	"2018"	"50-54 years"	"50-54"	"American Indian or Alaska Native"	"1002-5"	"Male"	"M"	Suppressed	121617	Suppressed
+	"2018"	"2018"	"50-54 years"	"50-54"	"Asian"	"A"	"Female"	"F"	Suppressed	649153	Suppressed
+	"2018"	"2018"	"50-54 years"	"50-54"	"Asian"	"A"	"Male"	"M"	Suppressed	563625	Suppressed
+	"2018"	"2018"	"50-54 years"	"50-54"	"Black or African American"	"2054-5"	"Female"	"F"	41	1451853	2.8
+	"2018"	"2018"	"50-54 years"	"50-54"	"Black or African American"	"2054-5"	"Male"	"M"	210	1278353	16.4
+	"2018"	"2018"	"50-54 years"	"50-54"	"Native Hawaiian or Other Pacific Islander"	"NHOPI"	"Female"	"F"	Suppressed	22821	Suppressed
+	"2018"	"2018"	"50-54 years"	"50-54"	"Native Hawaiian or Other Pacific Islander"	"NHOPI"	"Male"	"M"	Suppressed	22520	Suppressed
+	"2018"	"2018"	"50-54 years"	"50-54"	"White"	"2106-3"	"Female"	"F"	82	8203647	1.0
+	"2018"	"2018"	"50-54 years"	"50-54"	"White"	"2106-3"	"Male"	"M"	231	8148755	2.8
+	"2018"	"2018"	"50-54 years"	"50-54"	"More than one race"	"M"	"Female"	"F"	0	158433	Unreliable
+	"2018"	"2018"	"50-54 years"	"50-54"	"More than one race"	"M"	"Male"	"M"	Suppressed	142337	Suppressed
+	"2018"	"2018"	"55-59 years"	"55-59"	"American Indian or Alaska Native"	"1002-5"	"Female"	"F"	0	120633	Unreliable
+	"2018"	"2018"	"55-59 years"	"55-59"	"American Indian or Alaska Native"	"1002-5"	"Male"	"M"	Suppressed	114988	Suppressed
+	"2018"	"2018"	"55-59 years"	"55-59"	"Asian"	"A"	"Female"	"F"	Suppressed	604517	Suppressed
+	"2018"	"2018"	"55-59 years"	"55-59"	"Asian"	"A"	"Male"	"M"	Suppressed	512129	Suppressed
+	"2018"	"2018"	"55-59 years"	"55-59"	"Black or African American"	"2054-5"	"Female"	"F"	30	1463536	2.0
+	"2018"	"2018"	"55-59 years"	"55-59"	"Black or African American"	"2054-5"	"Male"	"M"	182	1261541	14.4
+	"2018"	"2018"	"55-59 years"	"55-59"	"Native Hawaiian or Other Pacific Islander"	"NHOPI"	"Female"	"F"	0	21261	Unreliable
+	"2018"	"2018"	"55-59 years"	"55-59"	"Native Hawaiian or Other Pacific Islander"	"NHOPI"	"Male"	"M"	0	20480	Unreliable
+	"2018"	"2018"	"55-59 years"	"55-59"	"White"	"2106-3"	"Female"	"F"	65	8910854	0.7
+	"2018"	"2018"	"55-59 years"	"55-59"	"White"	"2106-3"	"Male"	"M"	197	8624486	2.3
+	"2018"	"2018"	"55-59 years"	"55-59"	"More than one race"	"M"	"Female"	"F"	0	150857	Unreliable
+	"2018"	"2018"	"55-59 years"	"55-59"	"More than one race"	"M"	"Male"	"M"	Suppressed	135703	Suppressed
+	"2018"	"2018"	"60-64 years "	"60-64"	"American Indian or Alaska Native"	"1002-5"	"Female"	"F"	0	102523	Unreliable
+	"2018"	"2018"	"60-64 years "	"60-64"	"American Indian or Alaska Native"	"1002-5"	"Male"	"M"	Suppressed	94052	Suppressed
+	"2018"	"2018"	"60-64 years "	"60-64"	"Asian"	"A"	"Female"	"F"	Suppressed	554664	Suppressed
+	"2018"	"2018"	"60-64 years "	"60-64"	"Asian"	"A"	"Male"	"M"	Suppressed	450723	Suppressed
+	"2018"	"2018"	"60-64 years "	"60-64"	"Black or African American"	"2054-5"	"Female"	"F"	21	1301050	1.6
+	"2018"	"2018"	"60-64 years "	"60-64"	"Black or African American"	"2054-5"	"Male"	"M"	95	1073845	8.8
+	"2018"	"2018"	"60-64 years "	"60-64"	"Native Hawaiian or Other Pacific Islander"	"NHOPI"	"Female"	"F"	0	17443	Unreliable
+	"2018"	"2018"	"60-64 years "	"60-64"	"Native Hawaiian or Other Pacific Islander"	"NHOPI"	"Male"	"M"	0	16191	Unreliable
+	"2018"	"2018"	"60-64 years "	"60-64"	"White"	"2106-3"	"Female"	"F"	61	8500455	0.7
+	"2018"	"2018"	"60-64 years "	"60-64"	"White"	"2106-3"	"Male"	"M"	123	7982518	1.5
+	"2018"	"2018"	"60-64 years "	"60-64"	"More than one race"	"M"	"Female"	"F"	Suppressed	125980	Suppressed
+	"2018"	"2018"	"60-64 years "	"60-64"	"More than one race"	"M"	"Male"	"M"	Suppressed	112207	Suppressed
+	"2018"	"2018"	"65-69 years"	"65-69"	"American Indian or Alaska Native"	"1002-5"	"Female"	"F"	Suppressed	76833	Suppressed
+	"2018"	"2018"	"65-69 years"	"65-69"	"American Indian or Alaska Native"	"1002-5"	"Male"	"M"	Suppressed	68649	Suppressed
+	"2018"	"2018"	"65-69 years"	"65-69"	"Asian"	"A"	"Female"	"F"	Suppressed	469559	Suppressed
+	"2018"	"2018"	"65-69 years"	"65-69"	"Asian"	"A"	"Male"	"M"	Suppressed	367546	Suppressed
+	"2018"	"2018"	"65-69 years"	"65-69"	"Black or African American"	"2054-5"	"Female"	"F"	17	1027711	Unreliable
+	"2018"	"2018"	"65-69 years"	"65-69"	"Black or African American"	"2054-5"	"Male"	"M"	45	791560	5.7
+	"2018"	"2018"	"65-69 years"	"65-69"	"Native Hawaiian or Other Pacific Islander"	"NHOPI"	"Female"	"F"	0	13261	Unreliable
+	"2018"	"2018"	"65-69 years"	"65-69"	"Native Hawaiian or Other Pacific Islander"	"NHOPI"	"Male"	"M"	0	12280	Unreliable
+	"2018"	"2018"	"65-69 years"	"65-69"	"White"	"2106-3"	"Female"	"F"	48	7371013	0.7
+	"2018"	"2018"	"65-69 years"	"65-69"	"White"	"2106-3"	"Male"	"M"	79	6713016	1.2
+	"2018"	"2018"	"65-69 years"	"65-69"	"More than one race"	"M"	"Female"	"F"	0	93703	Unreliable
+	"2018"	"2018"	"65-69 years"	"65-69"	"More than one race"	"M"	"Male"	"M"	Suppressed	81762	Suppressed
+	"2018"	"2018"	"70-74 years"	"70-74"	"American Indian or Alaska Native"	"1002-5"	"Female"	"F"	Suppressed	53866	Suppressed
+	"2018"	"2018"	"70-74 years"	"70-74"	"American Indian or Alaska Native"	"1002-5"	"Male"	"M"	Suppressed	47373	Suppressed
+	"2018"	"2018"	"70-74 years"	"70-74"	"Asian"	"A"	"Female"	"F"	Suppressed	340247	Suppressed
+	"2018"	"2018"	"70-74 years"	"70-74"	"Asian"	"A"	"Male"	"M"	Suppressed	268291	Suppressed
+	"2018"	"2018"	"70-74 years"	"70-74"	"Black or African American"	"2054-5"	"Female"	"F"	10	722317	Unreliable
+	"2018"	"2018"	"70-74 years"	"70-74"	"Black or African American"	"2054-5"	"Male"	"M"	19	527361	Unreliable
+	"2018"	"2018"	"70-74 years"	"70-74"	"Native Hawaiian or Other Pacific Islander"	"NHOPI"	"Female"	"F"	0	9134	Unreliable
+	"2018"	"2018"	"70-74 years"	"70-74"	"Native Hawaiian or Other Pacific Islander"	"NHOPI"	"Male"	"M"	0	8515	Unreliable
+	"2018"	"2018"	"70-74 years"	"70-74"	"White"	"2106-3"	"Female"	"F"	49	6001102	0.8
+	"2018"	"2018"	"70-74 years"	"70-74"	"White"	"2106-3"	"Male"	"M"	57	5302945	1.1
+	"2018"	"2018"	"70-74 years"	"70-74"	"More than one race"	"M"	"Female"	"F"	0	67485	Unreliable
+	"2018"	"2018"	"70-74 years"	"70-74"	"More than one race"	"M"	"Male"	"M"	Suppressed	56787	Suppressed
+	"2018"	"2018"	"75-79 years"	"75-79"	"American Indian or Alaska Native"	"1002-5"	"Female"	"F"	0	34620	Unreliable
+	"2018"	"2018"	"75-79 years"	"75-79"	"American Indian or Alaska Native"	"1002-5"	"Male"	"M"	0	28596	Unreliable
+	"2018"	"2018"	"75-79 years"	"75-79"	"Asian"	"A"	"Female"	"F"	Suppressed	228632	Suppressed
+	"2018"	"2018"	"75-79 years"	"75-79"	"Asian"	"A"	"Male"	"M"	Suppressed	181752	Suppressed
+	"2018"	"2018"	"75-79 years"	"75-79"	"Black or African American"	"2054-5"	"Female"	"F"	Suppressed	496165	Suppressed
+	"2018"	"2018"	"75-79 years"	"75-79"	"Black or African American"	"2054-5"	"Male"	"M"	Suppressed	329086	Suppressed
+	"2018"	"2018"	"75-79 years"	"75-79"	"Native Hawaiian or Other Pacific Islander"	"NHOPI"	"Female"	"F"	0	5757	Unreliable
+	"2018"	"2018"	"75-79 years"	"75-79"	"Native Hawaiian or Other Pacific Islander"	"NHOPI"	"Male"	"M"	0	4923	Unreliable
+	"2018"	"2018"	"75-79 years"	"75-79"	"White"	"2106-3"	"Female"	"F"	32	4313074	0.7
+	"2018"	"2018"	"75-79 years"	"75-79"	"White"	"2106-3"	"Male"	"M"	28	3565466	0.8
+	"2018"	"2018"	"75-79 years"	"75-79"	"More than one race"	"M"	"Female"	"F"	0	44144	Unreliable
+	"2018"	"2018"	"75-79 years"	"75-79"	"More than one race"	"M"	"Male"	"M"	0	34851	Unreliable
+	"2018"	"2018"	"80-84 years"	"80-84"	"American Indian or Alaska Native"	"1002-5"	"Female"	"F"	0	22098	Unreliable
+	"2018"	"2018"	"80-84 years"	"80-84"	"American Indian or Alaska Native"	"1002-5"	"Male"	"M"	0	16134	Unreliable
+	"2018"	"2018"	"80-84 years"	"80-84"	"Asian"	"A"	"Female"	"F"	Suppressed	155594	Suppressed
+	"2018"	"2018"	"80-84 years"	"80-84"	"Asian"	"A"	"Male"	"M"	0	116509	Unreliable
+	"2018"	"2018"	"80-84 years"	"80-84"	"Black or African American"	"2054-5"	"Female"	"F"	Suppressed	336470	Suppressed
+	"2018"	"2018"	"80-84 years"	"80-84"	"Black or African American"	"2054-5"	"Male"	"M"	Suppressed	195786	Suppressed
+	"2018"	"2018"	"80-84 years"	"80-84"	"Native Hawaiian or Other Pacific Islander"	"NHOPI"	"Female"	"F"	0	3748	Unreliable
+	"2018"	"2018"	"80-84 years"	"80-84"	"Native Hawaiian or Other Pacific Islander"	"NHOPI"	"Male"	"M"	0	2919	Unreliable
+	"2018"	"2018"	"80-84 years"	"80-84"	"White"	"2106-3"	"Female"	"F"	17	2990755	Unreliable
+	"2018"	"2018"	"80-84 years"	"80-84"	"White"	"2106-3"	"Male"	"M"	18	2238341	Unreliable
+	"2018"	"2018"	"80-84 years"	"80-84"	"More than one race"	"M"	"Female"	"F"	0	28277	Unreliable
+	"2018"	"2018"	"80-84 years"	"80-84"	"More than one race"	"M"	"Male"	"M"	0	20677	Unreliable
+	"2018"	"2018"	"85-89 years"	"85-89"	"American Indian or Alaska Native"	"1002-5"	"Female"	"F"	0	Not Applicable	Not Applicable
+	"2018"	"2018"	"85-89 years"	"85-89"	"American Indian or Alaska Native"	"1002-5"	"Male"	"M"	0	Not Applicable	Not Applicable
+	"2018"	"2018"	"85-89 years"	"85-89"	"Asian"	"A"	"Female"	"F"	0	Not Applicable	Not Applicable
+	"2018"	"2018"	"85-89 years"	"85-89"	"Asian"	"A"	"Male"	"M"	Suppressed	Not Applicable	Not Applicable
+	"2018"	"2018"	"85-89 years"	"85-89"	"Black or African American"	"2054-5"	"Female"	"F"	Suppressed	Not Applicable	Not Applicable
+	"2018"	"2018"	"85-89 years"	"85-89"	"Black or African American"	"2054-5"	"Male"	"M"	Suppressed	Not Applicable	Not Applicable
+	"2018"	"2018"	"85-89 years"	"85-89"	"Native Hawaiian or Other Pacific Islander"	"NHOPI"	"Female"	"F"	0	Not Applicable	Not Applicable
+	"2018"	"2018"	"85-89 years"	"85-89"	"Native Hawaiian or Other Pacific Islander"	"NHOPI"	"Male"	"M"	0	Not Applicable	Not Applicable
+	"2018"	"2018"	"85-89 years"	"85-89"	"White"	"2106-3"	"Female"	"F"	11	Not Applicable	Not Applicable
+	"2018"	"2018"	"85-89 years"	"85-89"	"White"	"2106-3"	"Male"	"M"	13	Not Applicable	Not Applicable
+	"2018"	"2018"	"85-89 years"	"85-89"	"More than one race"	"M"	"Female"	"F"	0	Not Applicable	Not Applicable
+	"2018"	"2018"	"85-89 years"	"85-89"	"More than one race"	"M"	"Male"	"M"	0	Not Applicable	Not Applicable
+	"2018"	"2018"	"90-94 years"	"90-94"	"American Indian or Alaska Native"	"1002-5"	"Female"	"F"	0	Not Applicable	Not Applicable
+	"2018"	"2018"	"90-94 years"	"90-94"	"American Indian or Alaska Native"	"1002-5"	"Male"	"M"	0	Not Applicable	Not Applicable
+	"2018"	"2018"	"90-94 years"	"90-94"	"Asian"	"A"	"Female"	"F"	0	Not Applicable	Not Applicable
+	"2018"	"2018"	"90-94 years"	"90-94"	"Asian"	"A"	"Male"	"M"	0	Not Applicable	Not Applicable
+	"2018"	"2018"	"90-94 years"	"90-94"	"Black or African American"	"2054-5"	"Female"	"F"	0	Not Applicable	Not Applicable
+	"2018"	"2018"	"90-94 years"	"90-94"	"Black or African American"	"2054-5"	"Male"	"M"	Suppressed	Not Applicable	Not Applicable
+	"2018"	"2018"	"90-94 years"	"90-94"	"Native Hawaiian or Other Pacific Islander"	"NHOPI"	"Female"	"F"	0	Not Applicable	Not Applicable
+	"2018"	"2018"	"90-94 years"	"90-94"	"Native Hawaiian or Other Pacific Islander"	"NHOPI"	"Male"	"M"	0	Not Applicable	Not Applicable
+	"2018"	"2018"	"90-94 years"	"90-94"	"White"	"2106-3"	"Female"	"F"	Suppressed	Not Applicable	Not Applicable
+	"2018"	"2018"	"90-94 years"	"90-94"	"White"	"2106-3"	"Male"	"M"	Suppressed	Not Applicable	Not Applicable
+	"2018"	"2018"	"90-94 years"	"90-94"	"More than one race"	"M"	"Female"	"F"	0	Not Applicable	Not Applicable
+	"2018"	"2018"	"90-94 years"	"90-94"	"More than one race"	"M"	"Male"	"M"	0	Not Applicable	Not Applicable
+	"2018"	"2018"	"95-99 years"	"95-99"	"American Indian or Alaska Native"	"1002-5"	"Female"	"F"	0	Not Applicable	Not Applicable
+	"2018"	"2018"	"95-99 years"	"95-99"	"American Indian or Alaska Native"	"1002-5"	"Male"	"M"	0	Not Applicable	Not Applicable
+	"2018"	"2018"	"95-99 years"	"95-99"	"Asian"	"A"	"Female"	"F"	0	Not Applicable	Not Applicable
+	"2018"	"2018"	"95-99 years"	"95-99"	"Asian"	"A"	"Male"	"M"	0	Not Applicable	Not Applicable
+	"2018"	"2018"	"95-99 years"	"95-99"	"Black or African American"	"2054-5"	"Female"	"F"	0	Not Applicable	Not Applicable
+	"2018"	"2018"	"95-99 years"	"95-99"	"Black or African American"	"2054-5"	"Male"	"M"	0	Not Applicable	Not Applicable
+	"2018"	"2018"	"95-99 years"	"95-99"	"Native Hawaiian or Other Pacific Islander"	"NHOPI"	"Female"	"F"	0	Not Applicable	Not Applicable
+	"2018"	"2018"	"95-99 years"	"95-99"	"Native Hawaiian or Other Pacific Islander"	"NHOPI"	"Male"	"M"	0	Not Applicable	Not Applicable
+	"2018"	"2018"	"95-99 years"	"95-99"	"White"	"2106-3"	"Female"	"F"	Suppressed	Not Applicable	Not Applicable
+	"2018"	"2018"	"95-99 years"	"95-99"	"White"	"2106-3"	"Male"	"M"	0	Not Applicable	Not Applicable
+	"2018"	"2018"	"95-99 years"	"95-99"	"More than one race"	"M"	"Female"	"F"	0	Not Applicable	Not Applicable
+	"2018"	"2018"	"95-99 years"	"95-99"	"More than one race"	"M"	"Male"	"M"	0	Not Applicable	Not Applicable
+	"2018"	"2018"	"100+ years"	"100+"	"American Indian or Alaska Native"	"1002-5"	"Female"	"F"	0	Not Applicable	Not Applicable
+	"2018"	"2018"	"100+ years"	"100+"	"American Indian or Alaska Native"	"1002-5"	"Male"	"M"	0	Not Applicable	Not Applicable
+	"2018"	"2018"	"100+ years"	"100+"	"Asian"	"A"	"Female"	"F"	0	Not Applicable	Not Applicable
+	"2018"	"2018"	"100+ years"	"100+"	"Asian"	"A"	"Male"	"M"	0	Not Applicable	Not Applicable
+	"2018"	"2018"	"100+ years"	"100+"	"Black or African American"	"2054-5"	"Female"	"F"	0	Not Applicable	Not Applicable
+	"2018"	"2018"	"100+ years"	"100+"	"Black or African American"	"2054-5"	"Male"	"M"	0	Not Applicable	Not Applicable
+	"2018"	"2018"	"100+ years"	"100+"	"Native Hawaiian or Other Pacific Islander"	"NHOPI"	"Female"	"F"	0	Not Applicable	Not Applicable
+	"2018"	"2018"	"100+ years"	"100+"	"Native Hawaiian or Other Pacific Islander"	"NHOPI"	"Male"	"M"	0	Not Applicable	Not Applicable
+	"2018"	"2018"	"100+ years"	"100+"	"White"	"2106-3"	"Female"	"F"	0	Not Applicable	Not Applicable
+	"2018"	"2018"	"100+ years"	"100+"	"White"	"2106-3"	"Male"	"M"	0	Not Applicable	Not Applicable
+	"2018"	"2018"	"100+ years"	"100+"	"More than one race"	"M"	"Female"	"F"	0	Not Applicable	Not Applicable
+	"2018"	"2018"	"100+ years"	"100+"	"More than one race"	"M"	"Male"	"M"	0	Not Applicable	Not Applicable
+	"2018"	"2018"	"Not Stated"	"NS"	"American Indian or Alaska Native"	"1002-5"	"Female"	"F"	0	Not Applicable	Not Applicable
+	"2018"	"2018"	"Not Stated"	"NS"	"American Indian or Alaska Native"	"1002-5"	"Male"	"M"	0	Not Applicable	Not Applicable
+	"2018"	"2018"	"Not Stated"	"NS"	"Asian"	"A"	"Female"	"F"	0	Not Applicable	Not Applicable
+	"2018"	"2018"	"Not Stated"	"NS"	"Asian"	"A"	"Male"	"M"	0	Not Applicable	Not Applicable
+	"2018"	"2018"	"Not Stated"	"NS"	"Black or African American"	"2054-5"	"Female"	"F"	0	Not Applicable	Not Applicable
+	"2018"	"2018"	"Not Stated"	"NS"	"Black or African American"	"2054-5"	"Male"	"M"	0	Not Applicable	Not Applicable
+	"2018"	"2018"	"Not Stated"	"NS"	"Native Hawaiian or Other Pacific Islander"	"NHOPI"	"Female"	"F"	0	Not Applicable	Not Applicable
+	"2018"	"2018"	"Not Stated"	"NS"	"Native Hawaiian or Other Pacific Islander"	"NHOPI"	"Male"	"M"	0	Not Applicable	Not Applicable
+	"2018"	"2018"	"Not Stated"	"NS"	"White"	"2106-3"	"Female"	"F"	0	Not Applicable	Not Applicable
+	"2018"	"2018"	"Not Stated"	"NS"	"White"	"2106-3"	"Male"	"M"	Suppressed	Not Applicable	Not Applicable
+	"2018"	"2018"	"Not Stated"	"NS"	"More than one race"	"M"	"Female"	"F"	0	Not Applicable	Not Applicable
+	"2018"	"2018"	"Not Stated"	"NS"	"More than one race"	"M"	"Male"	"M"	0	Not Applicable	Not Applicable
+	"2019"	"2019"	"< 1 year"	"1"	"American Indian or Alaska Native"	"1002-5"	"Female"	"F"	0	29867	Unreliable
+	"2019"	"2019"	"< 1 year"	"1"	"American Indian or Alaska Native"	"1002-5"	"Male"	"M"	0	31183	Unreliable
+	"2019"	"2019"	"< 1 year"	"1"	"Asian"	"A"	"Female"	"F"	0	90537	Unreliable
+	"2019"	"2019"	"< 1 year"	"1"	"Asian"	"A"	"Male"	"M"	0	95541	Unreliable
+	"2019"	"2019"	"< 1 year"	"1"	"Black or African American"	"2054-5"	"Female"	"F"	Suppressed	280549	Suppressed
+	"2019"	"2019"	"< 1 year"	"1"	"Black or African American"	"2054-5"	"Male"	"M"	Suppressed	290934	Suppressed
+	"2019"	"2019"	"< 1 year"	"1"	"Native Hawaiian or Other Pacific Islander"	"NHOPI"	"Female"	"F"	0	5444	Unreliable
+	"2019"	"2019"	"< 1 year"	"1"	"Native Hawaiian or Other Pacific Islander"	"NHOPI"	"Male"	"M"	0	5698	Unreliable
+	"2019"	"2019"	"< 1 year"	"1"	"White"	"2106-3"	"Female"	"F"	Suppressed	1328470	Suppressed
+	"2019"	"2019"	"< 1 year"	"1"	"White"	"2106-3"	"Male"	"M"	Suppressed	1393789	Suppressed
+	"2019"	"2019"	"< 1 year"	"1"	"More than one race"	"M"	"Female"	"F"	0	113068	Unreliable
+	"2019"	"2019"	"< 1 year"	"1"	"More than one race"	"M"	"Male"	"M"	0	117972	Unreliable
+	"2019"	"2019"	"1-4 years"	"1-4"	"American Indian or Alaska Native"	"1002-5"	"Female"	"F"	0	124257	Unreliable
+	"2019"	"2019"	"1-4 years"	"1-4"	"American Indian or Alaska Native"	"1002-5"	"Male"	"M"	Suppressed	128919	Suppressed
+	"2019"	"2019"	"1-4 years"	"1-4"	"Asian"	"A"	"Female"	"F"	0	402651	Unreliable
+	"2019"	"2019"	"1-4 years"	"1-4"	"Asian"	"A"	"Male"	"M"	0	426321	Unreliable
+	"2019"	"2019"	"1-4 years"	"1-4"	"Black or African American"	"2054-5"	"Female"	"F"	10	1178252	Unreliable
+	"2019"	"2019"	"1-4 years"	"1-4"	"Black or African American"	"2054-5"	"Male"	"M"	14	1208423	Unreliable
+	"2019"	"2019"	"1-4 years"	"1-4"	"Native Hawaiian or Other Pacific Islander"	"NHOPI"	"Female"	"F"	0	23109	Unreliable
+	"2019"	"2019"	"1-4 years"	"1-4"	"Native Hawaiian or Other Pacific Islander"	"NHOPI"	"Male"	"M"	0	23973	Unreliable
+	"2019"	"2019"	"1-4 years"	"1-4"	"White"	"2106-3"	"Female"	"F"	Suppressed	5528197	Suppressed
+	"2019"	"2019"	"1-4 years"	"1-4"	"White"	"2106-3"	"Male"	"M"	13	5804628	Unreliable
+	"2019"	"2019"	"1-4 years"	"1-4"	"More than one race"	"M"	"Female"	"F"	0	463075	Unreliable
+	"2019"	"2019"	"1-4 years"	"1-4"	"More than one race"	"M"	"Male"	"M"	0	481826	Unreliable
+	"2019"	"2019"	"5-9 years"	"5-9"	"American Indian or Alaska Native"	"1002-5"	"Female"	"F"	0	159308	Unreliable
+	"2019"	"2019"	"5-9 years"	"5-9"	"American Indian or Alaska Native"	"1002-5"	"Male"	"M"	Suppressed	164972	Suppressed
+	"2019"	"2019"	"5-9 years"	"5-9"	"Asian"	"A"	"Female"	"F"	0	522824	Unreliable
+	"2019"	"2019"	"5-9 years"	"5-9"	"Asian"	"A"	"Male"	"M"	Suppressed	550386	Suppressed
+	"2019"	"2019"	"5-9 years"	"5-9"	"Black or African American"	"2054-5"	"Female"	"F"	11	1504849	Unreliable
+	"2019"	"2019"	"5-9 years"	"5-9"	"Black or African American"	"2054-5"	"Male"	"M"	21	1547452	1.4
+	"2019"	"2019"	"5-9 years"	"5-9"	"Native Hawaiian or Other Pacific Islander"	"NHOPI"	"Female"	"F"	0	28250	Unreliable
+	"2019"	"2019"	"5-9 years"	"5-9"	"Native Hawaiian or Other Pacific Islander"	"NHOPI"	"Male"	"M"	0	29361	Unreliable
+	"2019"	"2019"	"5-9 years"	"5-9"	"White"	"2106-3"	"Female"	"F"	13	7084989	Unreliable
+	"2019"	"2019"	"5-9 years"	"5-9"	"White"	"2106-3"	"Male"	"M"	19	7432676	Unreliable
+	"2019"	"2019"	"5-9 years"	"5-9"	"More than one race"	"M"	"Female"	"F"	0	572913	Unreliable
+	"2019"	"2019"	"5-9 years"	"5-9"	"More than one race"	"M"	"Male"	"M"	Suppressed	597915	Suppressed
+	"2019"	"2019"	"10-14 years"	"10-14"	"American Indian or Alaska Native"	"1002-5"	"Female"	"F"	0	164018	Unreliable
+	"2019"	"2019"	"10-14 years"	"10-14"	"American Indian or Alaska Native"	"1002-5"	"Male"	"M"	0	170237	Unreliable
+	"2019"	"2019"	"10-14 years"	"10-14"	"Asian"	"A"	"Female"	"F"	Suppressed	548402	Suppressed
+	"2019"	"2019"	"10-14 years"	"10-14"	"Asian"	"A"	"Male"	"M"	Suppressed	564500	Suppressed
+	"2019"	"2019"	"10-14 years"	"10-14"	"Black or African American"	"2054-5"	"Female"	"F"	13	1549173	Unreliable
+	"2019"	"2019"	"10-14 years"	"10-14"	"Black or African American"	"2054-5"	"Male"	"M"	60	1590426	3.8
+	"2019"	"2019"	"10-14 years"	"10-14"	"Native Hawaiian or Other Pacific Islander"	"NHOPI"	"Female"	"F"	Suppressed	30683	Suppressed
+	"2019"	"2019"	"10-14 years"	"10-14"	"Native Hawaiian or Other Pacific Islander"	"NHOPI"	"Male"	"M"	0	31543	Unreliable
+	"2019"	"2019"	"10-14 years"	"10-14"	"White"	"2106-3"	"Female"	"F"	17	7343403	Unreliable
+	"2019"	"2019"	"10-14 years"	"10-14"	"White"	"2106-3"	"Male"	"M"	43	7699102	0.6
+	"2019"	"2019"	"10-14 years"	"10-14"	"More than one race"	"M"	"Female"	"F"	0	544328	Unreliable
+	"2019"	"2019"	"10-14 years"	"10-14"	"More than one race"	"M"	"Male"	"M"	Suppressed	562453	Suppressed
+	"2019"	"2019"	"15-19 years"	"15-19"	"American Indian or Alaska Native"	"1002-5"	"Female"	"F"	Suppressed	159499	Suppressed
+	"2019"	"2019"	"15-19 years"	"15-19"	"American Indian or Alaska Native"	"1002-5"	"Male"	"M"	15	165160	Unreliable
+	"2019"	"2019"	"15-19 years"	"15-19"	"Asian"	"A"	"Female"	"F"	0	578033	Unreliable
+	"2019"	"2019"	"15-19 years"	"15-19"	"Asian"	"A"	"Male"	"M"	14	580384	Unreliable
+	"2019"	"2019"	"15-19 years"	"15-19"	"Black or African American"	"2054-5"	"Female"	"F"	113	1553023	7.3
+	"2019"	"2019"	"15-19 years"	"15-19"	"Black or African American"	"2054-5"	"Male"	"M"	1023	1595563	64.1
+	"2019"	"2019"	"15-19 years"	"15-19"	"Native Hawaiian or Other Pacific Islander"	"NHOPI"	"Female"	"F"	Suppressed	28902	Suppressed
+	"2019"	"2019"	"15-19 years"	"15-19"	"Native Hawaiian or Other Pacific Islander"	"NHOPI"	"Male"	"M"	10	30065	Unreliable
+	"2019"	"2019"	"15-19 years"	"15-19"	"White"	"2106-3"	"Female"	"F"	92	7525358	1.2
+	"2019"	"2019"	"15-19 years"	"15-19"	"White"	"2106-3"	"Male"	"M"	435	7898407	5.5
+	"2019"	"2019"	"15-19 years"	"15-19"	"More than one race"	"M"	"Female"	"F"	Suppressed	464148	Suppressed
+	"2019"	"2019"	"15-19 years"	"15-19"	"More than one race"	"M"	"Male"	"M"	41	476028	8.6
+	"2019"	"2019"	"20-24 years"	"20-24"	"American Indian or Alaska Native"	"1002-5"	"Female"	"F"	Suppressed	158347	Suppressed
+	"2019"	"2019"	"20-24 years"	"20-24"	"American Indian or Alaska Native"	"1002-5"	"Male"	"M"	23	164843	14.0
+	"2019"	"2019"	"20-24 years"	"20-24"	"Asian"	"A"	"Female"	"F"	Suppressed	646584	Suppressed
+	"2019"	"2019"	"20-24 years"	"20-24"	"Asian"	"A"	"Male"	"M"	14	658274	Unreliable
+	"2019"	"2019"	"20-24 years"	"20-24"	"Black or African American"	"2054-5"	"Female"	"F"	175	1626535	10.8
+	"2019"	"2019"	"20-24 years"	"20-24"	"Black or African American"	"2054-5"	"Male"	"M"	1597	1672322	95.5
+	"2019"	"2019"	"20-24 years"	"20-24"	"Native Hawaiian or Other Pacific Islander"	"NHOPI"	"Female"	"F"	0	28969	Unreliable
+	"2019"	"2019"	"20-24 years"	"20-24"	"Native Hawaiian or Other Pacific Islander"	"NHOPI"	"Male"	"M"	Suppressed	30768	Suppressed
+	"2019"	"2019"	"20-24 years"	"20-24"	"White"	"2106-3"	"Female"	"F"	123	7695287	1.6
+	"2019"	"2019"	"20-24 years"	"20-24"	"White"	"2106-3"	"Male"	"M"	602	8113485	7.4
+	"2019"	"2019"	"20-24 years"	"20-24"	"More than one race"	"M"	"Female"	"F"	Suppressed	412466	Suppressed
+	"2019"	"2019"	"20-24 years"	"20-24"	"More than one race"	"M"	"Male"	"M"	34	425060	8.0
+	"2019"	"2019"	"25-29 years"	"25-29"	"American Indian or Alaska Native"	"1002-5"	"Female"	"F"	Suppressed	167618	Suppressed
+	"2019"	"2019"	"25-29 years"	"25-29"	"American Indian or Alaska Native"	"1002-5"	"Male"	"M"	22	179542	12.3
+	"2019"	"2019"	"25-29 years"	"25-29"	"Asian"	"A"	"Female"	"F"	Suppressed	817605	Suppressed
+	"2019"	"2019"	"25-29 years"	"25-29"	"Asian"	"A"	"Male"	"M"	12	807951	Unreliable
+	"2019"	"2019"	"25-29 years"	"25-29"	"Black or African American"	"2054-5"	"Female"	"F"	144	1855461	7.8
+	"2019"	"2019"	"25-29 years"	"25-29"	"Black or African American"	"2054-5"	"Male"	"M"	1581	1890983	83.6
+	"2019"	"2019"	"25-29 years"	"25-29"	"Native Hawaiian or Other Pacific Islander"	"NHOPI"	"Female"	"F"	Suppressed	33502	Suppressed
+	"2019"	"2019"	"25-29 years"	"25-29"	"Native Hawaiian or Other Pacific Islander"	"NHOPI"	"Male"	"M"	Suppressed	35949	Suppressed
+	"2019"	"2019"	"25-29 years"	"25-29"	"White"	"2106-3"	"Female"	"F"	125	8262050	1.5
+	"2019"	"2019"	"25-29 years"	"25-29"	"White"	"2106-3"	"Male"	"M"	579	8723515	6.6
+	"2019"	"2019"	"25-29 years"	"25-29"	"More than one race"	"M"	"Female"	"F"	Suppressed	368210	Suppressed
+	"2019"	"2019"	"25-29 years"	"25-29"	"More than one race"	"M"	"Male"	"M"	27	366630	7.4
+	"2019"	"2019"	"30-34 years"	"30-34"	"American Indian or Alaska Native"	"1002-5"	"Female"	"F"	Suppressed	149661	Suppressed
+	"2019"	"2019"	"30-34 years"	"30-34"	"American Indian or Alaska Native"	"1002-5"	"Male"	"M"	19	165359	Unreliable
+	"2019"	"2019"	"30-34 years"	"30-34"	"Asian"	"A"	"Female"	"F"	Suppressed	881213	Suppressed
+	"2019"	"2019"	"30-34 years"	"30-34"	"Asian"	"A"	"Male"	"M"	23	827587	2.8
+	"2019"	"2019"	"30-34 years"	"30-34"	"Black or African American"	"2054-5"	"Female"	"F"	114	1660003	6.9
+	"2019"	"2019"	"30-34 years"	"30-34"	"Black or African American"	"2054-5"	"Male"	"M"	1134	1601917	70.8
+	"2019"	"2019"	"30-34 years"	"30-34"	"Native Hawaiian or Other Pacific Islander"	"NHOPI"	"Female"	"F"	Suppressed	33596	Suppressed
+	"2019"	"2019"	"30-34 years"	"30-34"	"Native Hawaiian or Other Pacific Islander"	"NHOPI"	"Male"	"M"	Suppressed	37362	Suppressed
+	"2019"	"2019"	"30-34 years"	"30-34"	"White"	"2106-3"	"Female"	"F"	132	8059180	1.6
+	"2019"	"2019"	"30-34 years"	"30-34"	"White"	"2106-3"	"Male"	"M"	524	8446320	6.2
+	"2019"	"2019"	"30-34 years"	"30-34"	"More than one race"	"M"	"Female"	"F"	Suppressed	293042	Suppressed
+	"2019"	"2019"	"30-34 years"	"30-34"	"More than one race"	"M"	"Male"	"M"	22	276065	8.0
+	"2019"	"2019"	"35-39 years"	"35-39"	"American Indian or Alaska Native"	"1002-5"	"Female"	"F"	Suppressed	143431	Suppressed
+	"2019"	"2019"	"35-39 years"	"35-39"	"American Indian or Alaska Native"	"1002-5"	"Male"	"M"	14	154058	Unreliable
+	"2019"	"2019"	"35-39 years"	"35-39"	"Asian"	"A"	"Female"	"F"	Suppressed	866255	Suppressed
+	"2019"	"2019"	"35-39 years"	"35-39"	"Asian"	"A"	"Male"	"M"	Suppressed	779335	Suppressed
+	"2019"	"2019"	"35-39 years"	"35-39"	"Black or African American"	"2054-5"	"Female"	"F"	97	1565644	6.2
+	"2019"	"2019"	"35-39 years"	"35-39"	"Black or African American"	"2054-5"	"Male"	"M"	770	1438276	53.5
+	"2019"	"2019"	"35-39 years"	"35-39"	"Native Hawaiian or Other Pacific Islander"	"NHOPI"	"Female"	"F"	0	32421	Unreliable
+	"2019"	"2019"	"35-39 years"	"35-39"	"Native Hawaiian or Other Pacific Islander"	"NHOPI"	"Male"	"M"	Suppressed	35542	Suppressed
+	"2019"	"2019"	"35-39 years"	"35-39"	"White"	"2106-3"	"Female"	"F"	126	7986105	1.6
+	"2019"	"2019"	"35-39 years"	"35-39"	"White"	"2106-3"	"Male"	"M"	457	8241017	5.5
+	"2019"	"2019"	"35-39 years"	"35-39"	"More than one race"	"M"	"Female"	"F"	Suppressed	258724	Suppressed
+	"2019"	"2019"	"35-39 years"	"35-39"	"More than one race"	"M"	"Male"	"M"	18	236713	Unreliable
+	"2019"	"2019"	"40-44 years"	"40-44"	"American Indian or Alaska Native"	"1002-5"	"Female"	"F"	Suppressed	129445	Suppressed
+	"2019"	"2019"	"40-44 years"	"40-44"	"American Indian or Alaska Native"	"1002-5"	"Male"	"M"	16	136447	Unreliable
+	"2019"	"2019"	"40-44 years"	"40-44"	"Asian"	"A"	"Female"	"F"	Suppressed	793322	Suppressed
+	"2019"	"2019"	"40-44 years"	"40-44"	"Asian"	"A"	"Male"	"M"	Suppressed	692781	Suppressed
+	"2019"	"2019"	"40-44 years"	"40-44"	"Black or African American"	"2054-5"	"Female"	"F"	75	1440802	5.2
+	"2019"	"2019"	"40-44 years"	"40-44"	"Black or African American"	"2054-5"	"Male"	"M"	526	1285453	40.9
+	"2019"	"2019"	"40-44 years"	"40-44"	"Native Hawaiian or Other Pacific Islander"	"NHOPI"	"Female"	"F"	0	27222	Unreliable
+	"2019"	"2019"	"40-44 years"	"40-44"	"Native Hawaiian or Other Pacific Islander"	"NHOPI"	"Male"	"M"	Suppressed	29129	Suppressed
+	"2019"	"2019"	"40-44 years"	"40-44"	"White"	"2106-3"	"Female"	"F"	125	7408669	1.7
+	"2019"	"2019"	"40-44 years"	"40-44"	"White"	"2106-3"	"Male"	"M"	383	7568184	5.1
+	"2019"	"2019"	"40-44 years"	"40-44"	"More than one race"	"M"	"Female"	"F"	Suppressed	215024	Suppressed
+	"2019"	"2019"	"40-44 years"	"40-44"	"More than one race"	"M"	"Male"	"M"	Suppressed	195145	Suppressed
+	"2019"	"2019"	"45-49 years"	"45-49"	"American Indian or Alaska Native"	"1002-5"	"Female"	"F"	Suppressed	125709	Suppressed
+	"2019"	"2019"	"45-49 years"	"45-49"	"American Indian or Alaska Native"	"1002-5"	"Male"	"M"	Suppressed	129414	Suppressed
+	"2019"	"2019"	"45-49 years"	"45-49"	"Asian"	"A"	"Female"	"F"	Suppressed	771131	Suppressed
+	"2019"	"2019"	"45-49 years"	"45-49"	"Asian"	"A"	"Male"	"M"	19	676325	Unreliable
+	"2019"	"2019"	"45-49 years"	"45-49"	"Black or African American"	"2054-5"	"Female"	"F"	51	1451345	3.5
+	"2019"	"2019"	"45-49 years"	"45-49"	"Black or African American"	"2054-5"	"Male"	"M"	327	1276791	25.6
+	"2019"	"2019"	"45-49 years"	"45-49"	"Native Hawaiian or Other Pacific Islander"	"NHOPI"	"Female"	"F"	Suppressed	24633	Suppressed
+	"2019"	"2019"	"45-49 years"	"45-49"	"Native Hawaiian or Other Pacific Islander"	"NHOPI"	"Male"	"M"	Suppressed	25435	Suppressed
+	"2019"	"2019"	"45-49 years"	"45-49"	"White"	"2106-3"	"Female"	"F"	99	7752420	1.3
+	"2019"	"2019"	"45-49 years"	"45-49"	"White"	"2106-3"	"Male"	"M"	281	7809387	3.6
+	"2019"	"2019"	"45-49 years"	"45-49"	"More than one race"	"M"	"Female"	"F"	0	187158	Unreliable
+	"2019"	"2019"	"45-49 years"	"45-49"	"More than one race"	"M"	"Male"	"M"	12	168003	Unreliable
+	"2019"	"2019"	"50-54 years"	"50-54"	"American Indian or Alaska Native"	"1002-5"	"Female"	"F"	Suppressed	119781	Suppressed
+	"2019"	"2019"	"50-54 years"	"50-54"	"American Indian or Alaska Native"	"1002-5"	"Male"	"M"	Suppressed	120871	Suppressed
+	"2019"	"2019"	"50-54 years"	"50-54"	"Asian"	"A"	"Female"	"F"	Suppressed	657903	Suppressed
+	"2019"	"2019"	"50-54 years"	"50-54"	"Asian"	"A"	"Male"	"M"	10	573499	Unreliable
+	"2019"	"2019"	"50-54 years"	"50-54"	"Black or African American"	"2054-5"	"Female"	"F"	36	1425303	2.5
+	"2019"	"2019"	"50-54 years"	"50-54"	"Black or African American"	"2054-5"	"Male"	"M"	197	1253207	15.7
+	"2019"	"2019"	"50-54 years"	"50-54"	"Native Hawaiian or Other Pacific Islander"	"NHOPI"	"Female"	"F"	0	23124	Unreliable
+	"2019"	"2019"	"50-54 years"	"50-54"	"Native Hawaiian or Other Pacific Islander"	"NHOPI"	"Male"	"M"	Suppressed	22928	Suppressed
+	"2019"	"2019"	"50-54 years"	"50-54"	"White"	"2106-3"	"Female"	"F"	82	8004484	1.0
+	"2019"	"2019"	"50-54 years"	"50-54"	"White"	"2106-3"	"Male"	"M"	206	7972299	2.6
+	"2019"	"2019"	"50-54 years"	"50-54"	"More than one race"	"M"	"Female"	"F"	Suppressed	159945	Suppressed
+	"2019"	"2019"	"50-54 years"	"50-54"	"More than one race"	"M"	"Male"	"M"	Suppressed	143807	Suppressed
+	"2019"	"2019"	"55-59 years"	"55-59"	"American Indian or Alaska Native"	"1002-5"	"Female"	"F"	0	121906	Unreliable
+	"2019"	"2019"	"55-59 years"	"55-59"	"American Indian or Alaska Native"	"1002-5"	"Male"	"M"	Suppressed	117227	Suppressed
+	"2019"	"2019"	"55-59 years"	"55-59"	"Asian"	"A"	"Female"	"F"	Suppressed	617747	Suppressed
+	"2019"	"2019"	"55-59 years"	"55-59"	"Asian"	"A"	"Male"	"M"	Suppressed	525283	Suppressed
+	"2019"	"2019"	"55-59 years"	"55-59"	"Black or African American"	"2054-5"	"Female"	"F"	25	1468538	1.7
+	"2019"	"2019"	"55-59 years"	"55-59"	"Black or African American"	"2054-5"	"Male"	"M"	185	1265153	14.6
+	"2019"	"2019"	"55-59 years"	"55-59"	"Native Hawaiian or Other Pacific Islander"	"NHOPI"	"Female"	"F"	0	22027	Unreliable
+	"2019"	"2019"	"55-59 years"	"55-59"	"Native Hawaiian or Other Pacific Islander"	"NHOPI"	"Male"	"M"	0	21073	Unreliable
+	"2019"	"2019"	"55-59 years"	"55-59"	"White"	"2106-3"	"Female"	"F"	81	8850887	0.9
+	"2019"	"2019"	"55-59 years"	"55-59"	"White"	"2106-3"	"Male"	"M"	204	8576309	2.4
+	"2019"	"2019"	"55-59 years"	"55-59"	"More than one race"	"M"	"Female"	"F"	Suppressed	153797	Suppressed
+	"2019"	"2019"	"55-59 years"	"55-59"	"More than one race"	"M"	"Male"	"M"	Suppressed	137444	Suppressed
+	"2019"	"2019"	"60-64 years "	"60-64"	"American Indian or Alaska Native"	"1002-5"	"Female"	"F"	Suppressed	105954	Suppressed
+	"2019"	"2019"	"60-64 years "	"60-64"	"American Indian or Alaska Native"	"1002-5"	"Male"	"M"	Suppressed	97384	Suppressed
+	"2019"	"2019"	"60-64 years "	"60-64"	"Asian"	"A"	"Female"	"F"	Suppressed	563222	Suppressed
+	"2019"	"2019"	"60-64 years "	"60-64"	"Asian"	"A"	"Male"	"M"	10	459796	Unreliable
+	"2019"	"2019"	"60-64 years "	"60-64"	"Black or African American"	"2054-5"	"Female"	"F"	16	1332321	Unreliable
+	"2019"	"2019"	"60-64 years "	"60-64"	"Black or African American"	"2054-5"	"Male"	"M"	100	1103863	9.1
+	"2019"	"2019"	"60-64 years "	"60-64"	"Native Hawaiian or Other Pacific Islander"	"NHOPI"	"Female"	"F"	0	18131	Unreliable
+	"2019"	"2019"	"60-64 years "	"60-64"	"Native Hawaiian or Other Pacific Islander"	"NHOPI"	"Male"	"M"	0	17167	Unreliable
+	"2019"	"2019"	"60-64 years "	"60-64"	"White"	"2106-3"	"Female"	"F"	64	8564001	0.7
+	"2019"	"2019"	"60-64 years "	"60-64"	"White"	"2106-3"	"Male"	"M"	116	8061864	1.4
+	"2019"	"2019"	"60-64 years "	"60-64"	"More than one race"	"M"	"Female"	"F"	0	130787	Unreliable
+	"2019"	"2019"	"60-64 years "	"60-64"	"More than one race"	"M"	"Male"	"M"	0	116656	Unreliable
+	"2019"	"2019"	"65-69 years"	"65-69"	"American Indian or Alaska Native"	"1002-5"	"Female"	"F"	Suppressed	80478	Suppressed
+	"2019"	"2019"	"65-69 years"	"65-69"	"American Indian or Alaska Native"	"1002-5"	"Male"	"M"	Suppressed	71407	Suppressed
+	"2019"	"2019"	"65-69 years"	"65-69"	"Asian"	"A"	"Female"	"F"	Suppressed	483921	Suppressed
+	"2019"	"2019"	"65-69 years"	"65-69"	"Asian"	"A"	"Male"	"M"	Suppressed	378674	Suppressed
+	"2019"	"2019"	"65-69 years"	"65-69"	"Black or African American"	"2054-5"	"Female"	"F"	Suppressed	1064201	Suppressed
+	"2019"	"2019"	"65-69 years"	"65-69"	"Black or African American"	"2054-5"	"Male"	"M"	53	819133	6.5
+	"2019"	"2019"	"65-69 years"	"65-69"	"Native Hawaiian or Other Pacific Islander"	"NHOPI"	"Female"	"F"	0	13856	Unreliable
+	"2019"	"2019"	"65-69 years"	"65-69"	"Native Hawaiian or Other Pacific Islander"	"NHOPI"	"Male"	"M"	0	12660	Unreliable
+	"2019"	"2019"	"65-69 years"	"65-69"	"White"	"2106-3"	"Female"	"F"	47	7514281	0.6
+	"2019"	"2019"	"65-69 years"	"65-69"	"White"	"2106-3"	"Male"	"M"	65	6831995	1.0
+	"2019"	"2019"	"65-69 years"	"65-69"	"More than one race"	"M"	"Female"	"F"	0	98491	Unreliable
+	"2019"	"2019"	"65-69 years"	"65-69"	"More than one race"	"M"	"Male"	"M"	Suppressed	85904	Suppressed
+	"2019"	"2019"	"70-74 years"	"70-74"	"American Indian or Alaska Native"	"1002-5"	"Female"	"F"	0	57552	Unreliable
+	"2019"	"2019"	"70-74 years"	"70-74"	"American Indian or Alaska Native"	"1002-5"	"Male"	"M"	Suppressed	50770	Suppressed
+	"2019"	"2019"	"70-74 years"	"70-74"	"Asian"	"A"	"Female"	"F"	Suppressed	366479	Suppressed
+	"2019"	"2019"	"70-74 years"	"70-74"	"Asian"	"A"	"Male"	"M"	0	286774	Unreliable
+	"2019"	"2019"	"70-74 years"	"70-74"	"Black or African American"	"2054-5"	"Female"	"F"	Suppressed	771158	Suppressed
+	"2019"	"2019"	"70-74 years"	"70-74"	"Black or African American"	"2054-5"	"Male"	"M"	27	561780	4.8
+	"2019"	"2019"	"70-74 years"	"70-74"	"Native Hawaiian or Other Pacific Islander"	"NHOPI"	"Female"	"F"	0	10026	Unreliable
+	"2019"	"2019"	"70-74 years"	"70-74"	"Native Hawaiian or Other Pacific Islander"	"NHOPI"	"Male"	"M"	0	9259	Unreliable
+	"2019"	"2019"	"70-74 years"	"70-74"	"White"	"2106-3"	"Female"	"F"	49	6251368	0.8
+	"2019"	"2019"	"70-74 years"	"70-74"	"White"	"2106-3"	"Male"	"M"	49	5530279	0.9
+	"2019"	"2019"	"70-74 years"	"70-74"	"More than one race"	"M"	"Female"	"F"	0	72043	Unreliable
+	"2019"	"2019"	"70-74 years"	"70-74"	"More than one race"	"M"	"Male"	"M"	0	60944	Unreliable
+	"2019"	"2019"	"75-79 years"	"75-79"	"American Indian or Alaska Native"	"1002-5"	"Female"	"F"	0	36818	Unreliable
+	"2019"	"2019"	"75-79 years"	"75-79"	"American Indian or Alaska Native"	"1002-5"	"Male"	"M"	Suppressed	30457	Suppressed
+	"2019"	"2019"	"75-79 years"	"75-79"	"Asian"	"A"	"Female"	"F"	Suppressed	241926	Suppressed
+	"2019"	"2019"	"75-79 years"	"75-79"	"Asian"	"A"	"Male"	"M"	0	190490	Unreliable
+	"2019"	"2019"	"75-79 years"	"75-79"	"Black or African American"	"2054-5"	"Female"	"F"	Suppressed	518159	Suppressed
+	"2019"	"2019"	"75-79 years"	"75-79"	"Black or African American"	"2054-5"	"Male"	"M"	Suppressed	343743	Suppressed
+	"2019"	"2019"	"75-79 years"	"75-79"	"Native Hawaiian or Other Pacific Islander"	"NHOPI"	"Female"	"F"	0	6108	Unreliable
+	"2019"	"2019"	"75-79 years"	"75-79"	"Native Hawaiian or Other Pacific Islander"	"NHOPI"	"Male"	"M"	0	5382	Unreliable
+	"2019"	"2019"	"75-79 years"	"75-79"	"White"	"2106-3"	"Female"	"F"	29	4483876	0.6
+	"2019"	"2019"	"75-79 years"	"75-79"	"White"	"2106-3"	"Male"	"M"	33	3711138	0.9
+	"2019"	"2019"	"75-79 years"	"75-79"	"More than one race"	"M"	"Female"	"F"	0	47279	Unreliable
+	"2019"	"2019"	"75-79 years"	"75-79"	"More than one race"	"M"	"Male"	"M"	0	37289	Unreliable
+	"2019"	"2019"	"80-84 years"	"80-84"	"American Indian or Alaska Native"	"1002-5"	"Female"	"F"	0	23461	Unreliable
+	"2019"	"2019"	"80-84 years"	"80-84"	"American Indian or Alaska Native"	"1002-5"	"Male"	"M"	0	17351	Unreliable
+	"2019"	"2019"	"80-84 years"	"80-84"	"Asian"	"A"	"Female"	"F"	Suppressed	163352	Suppressed
+	"2019"	"2019"	"80-84 years"	"80-84"	"Asian"	"A"	"Male"	"M"	0	123778	Unreliable
+	"2019"	"2019"	"80-84 years"	"80-84"	"Black or African American"	"2054-5"	"Female"	"F"	Suppressed	349141	Suppressed
+	"2019"	"2019"	"80-84 years"	"80-84"	"Black or African American"	"2054-5"	"Male"	"M"	Suppressed	206090	Suppressed
+	"2019"	"2019"	"80-84 years"	"80-84"	"Native Hawaiian or Other Pacific Islander"	"NHOPI"	"Female"	"F"	0	4045	Unreliable
+	"2019"	"2019"	"80-84 years"	"80-84"	"Native Hawaiian or Other Pacific Islander"	"NHOPI"	"Male"	"M"	0	3090	Unreliable
+	"2019"	"2019"	"80-84 years"	"80-84"	"White"	"2106-3"	"Female"	"F"	20	3067596	0.7
+	"2019"	"2019"	"80-84 years"	"80-84"	"White"	"2106-3"	"Male"	"M"	10	2307320	Unreliable
+	"2019"	"2019"	"80-84 years"	"80-84"	"More than one race"	"M"	"Female"	"F"	0	29888	Unreliable
+	"2019"	"2019"	"80-84 years"	"80-84"	"More than one race"	"M"	"Male"	"M"	0	22095	Unreliable
+	"2019"	"2019"	"85-89 years"	"85-89"	"American Indian or Alaska Native"	"1002-5"	"Female"	"F"	0	Not Applicable	Not Applicable
+	"2019"	"2019"	"85-89 years"	"85-89"	"American Indian or Alaska Native"	"1002-5"	"Male"	"M"	0	Not Applicable	Not Applicable
+	"2019"	"2019"	"85-89 years"	"85-89"	"Asian"	"A"	"Female"	"F"	Suppressed	Not Applicable	Not Applicable
+	"2019"	"2019"	"85-89 years"	"85-89"	"Asian"	"A"	"Male"	"M"	0	Not Applicable	Not Applicable
+	"2019"	"2019"	"85-89 years"	"85-89"	"Black or African American"	"2054-5"	"Female"	"F"	0	Not Applicable	Not Applicable
+	"2019"	"2019"	"85-89 years"	"85-89"	"Black or African American"	"2054-5"	"Male"	"M"	Suppressed	Not Applicable	Not Applicable
+	"2019"	"2019"	"85-89 years"	"85-89"	"Native Hawaiian or Other Pacific Islander"	"NHOPI"	"Female"	"F"	0	Not Applicable	Not Applicable
+	"2019"	"2019"	"85-89 years"	"85-89"	"Native Hawaiian or Other Pacific Islander"	"NHOPI"	"Male"	"M"	0	Not Applicable	Not Applicable
+	"2019"	"2019"	"85-89 years"	"85-89"	"White"	"2106-3"	"Female"	"F"	16	Not Applicable	Not Applicable
+	"2019"	"2019"	"85-89 years"	"85-89"	"White"	"2106-3"	"Male"	"M"	Suppressed	Not Applicable	Not Applicable
+	"2019"	"2019"	"85-89 years"	"85-89"	"More than one race"	"M"	"Female"	"F"	0	Not Applicable	Not Applicable
+	"2019"	"2019"	"85-89 years"	"85-89"	"More than one race"	"M"	"Male"	"M"	0	Not Applicable	Not Applicable
+	"2019"	"2019"	"90-94 years"	"90-94"	"American Indian or Alaska Native"	"1002-5"	"Female"	"F"	0	Not Applicable	Not Applicable
+	"2019"	"2019"	"90-94 years"	"90-94"	"American Indian or Alaska Native"	"1002-5"	"Male"	"M"	0	Not Applicable	Not Applicable
+	"2019"	"2019"	"90-94 years"	"90-94"	"Asian"	"A"	"Female"	"F"	0	Not Applicable	Not Applicable
+	"2019"	"2019"	"90-94 years"	"90-94"	"Asian"	"A"	"Male"	"M"	0	Not Applicable	Not Applicable
+	"2019"	"2019"	"90-94 years"	"90-94"	"Black or African American"	"2054-5"	"Female"	"F"	0	Not Applicable	Not Applicable
+	"2019"	"2019"	"90-94 years"	"90-94"	"Black or African American"	"2054-5"	"Male"	"M"	0	Not Applicable	Not Applicable
+	"2019"	"2019"	"90-94 years"	"90-94"	"Native Hawaiian or Other Pacific Islander"	"NHOPI"	"Female"	"F"	0	Not Applicable	Not Applicable
+	"2019"	"2019"	"90-94 years"	"90-94"	"Native Hawaiian or Other Pacific Islander"	"NHOPI"	"Male"	"M"	0	Not Applicable	Not Applicable
+	"2019"	"2019"	"90-94 years"	"90-94"	"White"	"2106-3"	"Female"	"F"	Suppressed	Not Applicable	Not Applicable
+	"2019"	"2019"	"90-94 years"	"90-94"	"White"	"2106-3"	"Male"	"M"	Suppressed	Not Applicable	Not Applicable
+	"2019"	"2019"	"90-94 years"	"90-94"	"More than one race"	"M"	"Female"	"F"	0	Not Applicable	Not Applicable
+	"2019"	"2019"	"90-94 years"	"90-94"	"More than one race"	"M"	"Male"	"M"	0	Not Applicable	Not Applicable
+	"2019"	"2019"	"95-99 years"	"95-99"	"American Indian or Alaska Native"	"1002-5"	"Female"	"F"	0	Not Applicable	Not Applicable
+	"2019"	"2019"	"95-99 years"	"95-99"	"American Indian or Alaska Native"	"1002-5"	"Male"	"M"	0	Not Applicable	Not Applicable
+	"2019"	"2019"	"95-99 years"	"95-99"	"Asian"	"A"	"Female"	"F"	0	Not Applicable	Not Applicable
+	"2019"	"2019"	"95-99 years"	"95-99"	"Asian"	"A"	"Male"	"M"	0	Not Applicable	Not Applicable
+	"2019"	"2019"	"95-99 years"	"95-99"	"Black or African American"	"2054-5"	"Female"	"F"	0	Not Applicable	Not Applicable
+	"2019"	"2019"	"95-99 years"	"95-99"	"Black or African American"	"2054-5"	"Male"	"M"	0	Not Applicable	Not Applicable
+	"2019"	"2019"	"95-99 years"	"95-99"	"Native Hawaiian or Other Pacific Islander"	"NHOPI"	"Female"	"F"	0	Not Applicable	Not Applicable
+	"2019"	"2019"	"95-99 years"	"95-99"	"Native Hawaiian or Other Pacific Islander"	"NHOPI"	"Male"	"M"	0	Not Applicable	Not Applicable
+	"2019"	"2019"	"95-99 years"	"95-99"	"White"	"2106-3"	"Female"	"F"	0	Not Applicable	Not Applicable
+	"2019"	"2019"	"95-99 years"	"95-99"	"White"	"2106-3"	"Male"	"M"	0	Not Applicable	Not Applicable
+	"2019"	"2019"	"95-99 years"	"95-99"	"More than one race"	"M"	"Female"	"F"	0	Not Applicable	Not Applicable
+	"2019"	"2019"	"95-99 years"	"95-99"	"More than one race"	"M"	"Male"	"M"	0	Not Applicable	Not Applicable
+	"2019"	"2019"	"100+ years"	"100+"	"American Indian or Alaska Native"	"1002-5"	"Female"	"F"	0	Not Applicable	Not Applicable
+	"2019"	"2019"	"100+ years"	"100+"	"American Indian or Alaska Native"	"1002-5"	"Male"	"M"	0	Not Applicable	Not Applicable
+	"2019"	"2019"	"100+ years"	"100+"	"Asian"	"A"	"Female"	"F"	0	Not Applicable	Not Applicable
+	"2019"	"2019"	"100+ years"	"100+"	"Asian"	"A"	"Male"	"M"	0	Not Applicable	Not Applicable
+	"2019"	"2019"	"100+ years"	"100+"	"Black or African American"	"2054-5"	"Female"	"F"	0	Not Applicable	Not Applicable
+	"2019"	"2019"	"100+ years"	"100+"	"Black or African American"	"2054-5"	"Male"	"M"	0	Not Applicable	Not Applicable
+	"2019"	"2019"	"100+ years"	"100+"	"Native Hawaiian or Other Pacific Islander"	"NHOPI"	"Female"	"F"	0	Not Applicable	Not Applicable
+	"2019"	"2019"	"100+ years"	"100+"	"Native Hawaiian or Other Pacific Islander"	"NHOPI"	"Male"	"M"	0	Not Applicable	Not Applicable
+	"2019"	"2019"	"100+ years"	"100+"	"White"	"2106-3"	"Female"	"F"	0	Not Applicable	Not Applicable
+	"2019"	"2019"	"100+ years"	"100+"	"White"	"2106-3"	"Male"	"M"	0	Not Applicable	Not Applicable
+	"2019"	"2019"	"100+ years"	"100+"	"More than one race"	"M"	"Female"	"F"	0	Not Applicable	Not Applicable
+	"2019"	"2019"	"100+ years"	"100+"	"More than one race"	"M"	"Male"	"M"	0	Not Applicable	Not Applicable
+	"2019"	"2019"	"Not Stated"	"NS"	"American Indian or Alaska Native"	"1002-5"	"Female"	"F"	0	Not Applicable	Not Applicable
+	"2019"	"2019"	"Not Stated"	"NS"	"American Indian or Alaska Native"	"1002-5"	"Male"	"M"	0	Not Applicable	Not Applicable
+	"2019"	"2019"	"Not Stated"	"NS"	"Asian"	"A"	"Female"	"F"	0	Not Applicable	Not Applicable
+	"2019"	"2019"	"Not Stated"	"NS"	"Asian"	"A"	"Male"	"M"	0	Not Applicable	Not Applicable
+	"2019"	"2019"	"Not Stated"	"NS"	"Black or African American"	"2054-5"	"Female"	"F"	0	Not Applicable	Not Applicable
+	"2019"	"2019"	"Not Stated"	"NS"	"Black or African American"	"2054-5"	"Male"	"M"	0	Not Applicable	Not Applicable
+	"2019"	"2019"	"Not Stated"	"NS"	"Native Hawaiian or Other Pacific Islander"	"NHOPI"	"Female"	"F"	0	Not Applicable	Not Applicable
+	"2019"	"2019"	"Not Stated"	"NS"	"Native Hawaiian or Other Pacific Islander"	"NHOPI"	"Male"	"M"	0	Not Applicable	Not Applicable
+	"2019"	"2019"	"Not Stated"	"NS"	"White"	"2106-3"	"Female"	"F"	Suppressed	Not Applicable	Not Applicable
+	"2019"	"2019"	"Not Stated"	"NS"	"White"	"2106-3"	"Male"	"M"	0	Not Applicable	Not Applicable
+	"2019"	"2019"	"Not Stated"	"NS"	"More than one race"	"M"	"Female"	"F"	0	Not Applicable	Not Applicable
+	"2019"	"2019"	"Not Stated"	"NS"	"More than one race"	"M"	"Male"	"M"	0	Not Applicable	Not Applicable
+	"2020"	"2020"	"< 1 year"	"1"	"American Indian or Alaska Native"	"1002-5"	"Female"	"F"	0	34336	Unreliable
+	"2020"	"2020"	"< 1 year"	"1"	"American Indian or Alaska Native"	"1002-5"	"Male"	"M"	0	35782	Unreliable
+	"2020"	"2020"	"< 1 year"	"1"	"Asian"	"A"	"Female"	"F"	0	105516	Unreliable
+	"2020"	"2020"	"< 1 year"	"1"	"Asian"	"A"	"Male"	"M"	0	111314	Unreliable
+	"2020"	"2020"	"< 1 year"	"1"	"Black or African American"	"2054-5"	"Female"	"F"	Suppressed	290531	Suppressed
+	"2020"	"2020"	"< 1 year"	"1"	"Black or African American"	"2054-5"	"Male"	"M"	Suppressed	300515	Suppressed
+	"2020"	"2020"	"< 1 year"	"1"	"Native Hawaiian or Other Pacific Islander"	"NHOPI"	"Female"	"F"	0	6711	Unreliable
+	"2020"	"2020"	"< 1 year"	"1"	"Native Hawaiian or Other Pacific Islander"	"NHOPI"	"Male"	"M"	0	7080	Unreliable
+	"2020"	"2020"	"< 1 year"	"1"	"White"	"2106-3"	"Female"	"F"	Suppressed	1269548	Suppressed
+	"2020"	"2020"	"< 1 year"	"1"	"White"	"2106-3"	"Male"	"M"	Suppressed	1327880	Suppressed
+	"2020"	"2020"	"< 1 year"	"1"	"More than one race"	"M"	"Female"	"F"	0	120227	Unreliable
+	"2020"	"2020"	"< 1 year"	"1"	"More than one race"	"M"	"Male"	"M"	Suppressed	125570	Suppressed
+	"2020"	"2020"	"1-4 years"	"1-4"	"American Indian or Alaska Native"	"1002-5"	"Female"	"F"	0	138360	Unreliable
+	"2020"	"2020"	"1-4 years"	"1-4"	"American Indian or Alaska Native"	"1002-5"	"Male"	"M"	0	143999	Unreliable
+	"2020"	"2020"	"1-4 years"	"1-4"	"Asian"	"A"	"Female"	"F"	0	459209	Unreliable
+	"2020"	"2020"	"1-4 years"	"1-4"	"Asian"	"A"	"Male"	"M"	Suppressed	488141	Suppressed
+	"2020"	"2020"	"1-4 years"	"1-4"	"Black or African American"	"2054-5"	"Female"	"F"	16	1200174	Unreliable
+	"2020"	"2020"	"1-4 years"	"1-4"	"Black or African American"	"2054-5"	"Male"	"M"	26	1228358	2.1
+	"2020"	"2020"	"1-4 years"	"1-4"	"Native Hawaiian or Other Pacific Islander"	"NHOPI"	"Female"	"F"	0	27819	Unreliable
+	"2020"	"2020"	"1-4 years"	"1-4"	"Native Hawaiian or Other Pacific Islander"	"NHOPI"	"Male"	"M"	0	29291	Unreliable
+	"2020"	"2020"	"1-4 years"	"1-4"	"White"	"2106-3"	"Female"	"F"	Suppressed	5302482	Suppressed
+	"2020"	"2020"	"1-4 years"	"1-4"	"White"	"2106-3"	"Male"	"M"	20	5555864	0.4
+	"2020"	"2020"	"1-4 years"	"1-4"	"More than one race"	"M"	"Female"	"F"	Suppressed	485222	Suppressed
+	"2020"	"2020"	"1-4 years"	"1-4"	"More than one race"	"M"	"Male"	"M"	Suppressed	507363	Suppressed
+	"2020"	"2020"	"5-9 years"	"5-9"	"American Indian or Alaska Native"	"1002-5"	"Female"	"F"	0	170494	Unreliable
+	"2020"	"2020"	"5-9 years"	"5-9"	"American Indian or Alaska Native"	"1002-5"	"Male"	"M"	Suppressed	176302	Suppressed
+	"2020"	"2020"	"5-9 years"	"5-9"	"Asian"	"A"	"Female"	"F"	Suppressed	584713	Suppressed
+	"2020"	"2020"	"5-9 years"	"5-9"	"Asian"	"A"	"Male"	"M"	0	618319	Unreliable
+	"2020"	"2020"	"5-9 years"	"5-9"	"Black or African American"	"2054-5"	"Female"	"F"	25	1529527	1.6
+	"2020"	"2020"	"5-9 years"	"5-9"	"Black or African American"	"2054-5"	"Male"	"M"	28	1571862	1.8
+	"2020"	"2020"	"5-9 years"	"5-9"	"Native Hawaiian or Other Pacific Islander"	"NHOPI"	"Female"	"F"	0	33191	Unreliable
+	"2020"	"2020"	"5-9 years"	"5-9"	"Native Hawaiian or Other Pacific Islander"	"NHOPI"	"Male"	"M"	0	34583	Unreliable
+	"2020"	"2020"	"5-9 years"	"5-9"	"White"	"2106-3"	"Female"	"F"	13	6972687	Unreliable
+	"2020"	"2020"	"5-9 years"	"5-9"	"White"	"2106-3"	"Male"	"M"	19	7317871	Unreliable
+	"2020"	"2020"	"5-9 years"	"5-9"	"More than one race"	"M"	"Female"	"F"	Suppressed	600346	Suppressed
+	"2020"	"2020"	"5-9 years"	"5-9"	"More than one race"	"M"	"Male"	"M"	Suppressed	627816	Suppressed
+	"2020"	"2020"	"10-14 years"	"10-14"	"American Indian or Alaska Native"	"1002-5"	"Female"	"F"	Suppressed	163896	Suppressed
+	"2020"	"2020"	"10-14 years"	"10-14"	"American Indian or Alaska Native"	"1002-5"	"Male"	"M"	0	170025	Unreliable
+	"2020"	"2020"	"10-14 years"	"10-14"	"Asian"	"A"	"Female"	"F"	Suppressed	547592	Suppressed
+	"2020"	"2020"	"10-14 years"	"10-14"	"Asian"	"A"	"Male"	"M"	Suppressed	568393	Suppressed
+	"2020"	"2020"	"10-14 years"	"10-14"	"Black or African American"	"2054-5"	"Female"	"F"	23	1554672	1.5
+	"2020"	"2020"	"10-14 years"	"10-14"	"Black or African American"	"2054-5"	"Male"	"M"	98	1595962	6.1
+	"2020"	"2020"	"10-14 years"	"10-14"	"Native Hawaiian or Other Pacific Islander"	"NHOPI"	"Female"	"F"	0	31013	Unreliable
+	"2020"	"2020"	"10-14 years"	"10-14"	"Native Hawaiian or Other Pacific Islander"	"NHOPI"	"Male"	"M"	0	31644	Unreliable
+	"2020"	"2020"	"10-14 years"	"10-14"	"White"	"2106-3"	"Female"	"F"	20	7300880	0.3
+	"2020"	"2020"	"10-14 years"	"10-14"	"White"	"2106-3"	"Male"	"M"	63	7648306	0.8
+	"2020"	"2020"	"10-14 years"	"10-14"	"More than one race"	"M"	"Female"	"F"	Suppressed	561402	Suppressed
+	"2020"	"2020"	"10-14 years"	"10-14"	"More than one race"	"M"	"Male"	"M"	Suppressed	580638	Suppressed
+	"2020"	"2020"	"15-19 years"	"15-19"	"American Indian or Alaska Native"	"1002-5"	"Female"	"F"	Suppressed	159879	Suppressed
+	"2020"	"2020"	"15-19 years"	"15-19"	"American Indian or Alaska Native"	"1002-5"	"Male"	"M"	23	165518	13.9
+	"2020"	"2020"	"15-19 years"	"15-19"	"Asian"	"A"	"Female"	"F"	Suppressed	579036	Suppressed
+	"2020"	"2020"	"15-19 years"	"15-19"	"Asian"	"A"	"Male"	"M"	Suppressed	582031	Suppressed
+	"2020"	"2020"	"15-19 years"	"15-19"	"Black or African American"	"2054-5"	"Female"	"F"	144	1536354	9.4
+	"2020"	"2020"	"15-19 years"	"15-19"	"Black or African American"	"2054-5"	"Male"	"M"	1433	1576851	90.9
+	"2020"	"2020"	"15-19 years"	"15-19"	"Native Hawaiian or Other Pacific Islander"	"NHOPI"	"Female"	"F"	0	29388	Unreliable
+	"2020"	"2020"	"15-19 years"	"15-19"	"Native Hawaiian or Other Pacific Islander"	"NHOPI"	"Male"	"M"	Suppressed	30419	Suppressed
+	"2020"	"2020"	"15-19 years"	"15-19"	"White"	"2106-3"	"Female"	"F"	126	7484018	1.7
+	"2020"	"2020"	"15-19 years"	"15-19"	"White"	"2106-3"	"Male"	"M"	624	7849904	7.9
+	"2020"	"2020"	"15-19 years"	"15-19"	"More than one race"	"M"	"Female"	"F"	11	477657	Unreliable
+	"2020"	"2020"	"15-19 years"	"15-19"	"More than one race"	"M"	"Male"	"M"	41	489874	8.4
+	"2020"	"2020"	"20-24 years"	"20-24"	"American Indian or Alaska Native"	"1002-5"	"Female"	"F"	Suppressed	158917	Suppressed
+	"2020"	"2020"	"20-24 years"	"20-24"	"American Indian or Alaska Native"	"1002-5"	"Male"	"M"	23	165120	13.9
+	"2020"	"2020"	"20-24 years"	"20-24"	"Asian"	"A"	"Female"	"F"	Suppressed	638319	Suppressed
+	"2020"	"2020"	"20-24 years"	"20-24"	"Asian"	"A"	"Male"	"M"	30	648682	4.6
+	"2020"	"2020"	"20-24 years"	"20-24"	"Black or African American"	"2054-5"	"Female"	"F"	256	1619738	15.8
+	"2020"	"2020"	"20-24 years"	"20-24"	"Black or African American"	"2054-5"	"Male"	"M"	2221	1662019	133.6
+	"2020"	"2020"	"20-24 years"	"20-24"	"Native Hawaiian or Other Pacific Islander"	"NHOPI"	"Female"	"F"	Suppressed	28764	Suppressed
+	"2020"	"2020"	"20-24 years"	"20-24"	"Native Hawaiian or Other Pacific Islander"	"NHOPI"	"Male"	"M"	Suppressed	30926	Suppressed
+	"2020"	"2020"	"20-24 years"	"20-24"	"White"	"2106-3"	"Female"	"F"	157	7690526	2.0
+	"2020"	"2020"	"20-24 years"	"20-24"	"White"	"2106-3"	"Male"	"M"	801	8089300	9.9
+	"2020"	"2020"	"20-24 years"	"20-24"	"More than one race"	"M"	"Female"	"F"	10	425645	Unreliable
+	"2020"	"2020"	"20-24 years"	"20-24"	"More than one race"	"M"	"Male"	"M"	42	436799	9.6
+	"2020"	"2020"	"25-29 years"	"25-29"	"American Indian or Alaska Native"	"1002-5"	"Female"	"F"	Suppressed	166948	Suppressed
+	"2020"	"2020"	"25-29 years"	"25-29"	"American Indian or Alaska Native"	"1002-5"	"Male"	"M"	36	176709	20.4
+	"2020"	"2020"	"25-29 years"	"25-29"	"Asian"	"A"	"Female"	"F"	Suppressed	791622	Suppressed
+	"2020"	"2020"	"25-29 years"	"25-29"	"Asian"	"A"	"Male"	"M"	20	789857	2.5
+	"2020"	"2020"	"25-29 years"	"25-29"	"Black or African American"	"2054-5"	"Female"	"F"	234	1820832	12.9
+	"2020"	"2020"	"25-29 years"	"25-29"	"Black or African American"	"2054-5"	"Male"	"M"	2161	1868095	115.7
+	"2020"	"2020"	"25-29 years"	"25-29"	"Native Hawaiian or Other Pacific Islander"	"NHOPI"	"Female"	"F"	0	32890	Unreliable
+	"2020"	"2020"	"25-29 years"	"25-29"	"Native Hawaiian or Other Pacific Islander"	"NHOPI"	"Male"	"M"	Suppressed	34987	Suppressed
+	"2020"	"2020"	"25-29 years"	"25-29"	"White"	"2106-3"	"Female"	"F"	155	8163531	1.9
+	"2020"	"2020"	"25-29 years"	"25-29"	"White"	"2106-3"	"Male"	"M"	734	8622592	8.5
+	"2020"	"2020"	"25-29 years"	"25-29"	"More than one race"	"M"	"Female"	"F"	Suppressed	380294	Suppressed
+	"2020"	"2020"	"25-29 years"	"25-29"	"More than one race"	"M"	"Male"	"M"	37	382886	9.7
+	"2020"	"2020"	"30-34 years"	"30-34"	"American Indian or Alaska Native"	"1002-5"	"Female"	"F"	Suppressed	153542	Suppressed
+	"2020"	"2020"	"30-34 years"	"30-34"	"American Indian or Alaska Native"	"1002-5"	"Male"	"M"	26	169427	15.3
+	"2020"	"2020"	"30-34 years"	"30-34"	"Asian"	"A"	"Female"	"F"	Suppressed	889768	Suppressed
+	"2020"	"2020"	"30-34 years"	"30-34"	"Asian"	"A"	"Male"	"M"	20	843185	2.4
+	"2020"	"2020"	"30-34 years"	"30-34"	"Black or African American"	"2054-5"	"Female"	"F"	169	1725678	9.8
+	"2020"	"2020"	"30-34 years"	"30-34"	"Black or African American"	"2054-5"	"Male"	"M"	1621	1680233	96.5
+	"2020"	"2020"	"30-34 years"	"30-34"	"Native Hawaiian or Other Pacific Islander"	"NHOPI"	"Female"	"F"	Suppressed	34274	Suppressed
+	"2020"	"2020"	"30-34 years"	"30-34"	"Native Hawaiian or Other Pacific Islander"	"NHOPI"	"Male"	"M"	Suppressed	38282	Suppressed
+	"2020"	"2020"	"30-34 years"	"30-34"	"White"	"2106-3"	"Female"	"F"	173	8157981	2.1
+	"2020"	"2020"	"30-34 years"	"30-34"	"White"	"2106-3"	"Male"	"M"	679	8545859	7.9
+	"2020"	"2020"	"30-34 years"	"30-34"	"More than one race"	"M"	"Female"	"F"	10	307907	Unreliable
+	"2020"	"2020"	"30-34 years"	"30-34"	"More than one race"	"M"	"Male"	"M"	42	292267	14.4
+	"2020"	"2020"	"35-39 years"	"35-39"	"American Indian or Alaska Native"	"1002-5"	"Female"	"F"	Suppressed	144072	Suppressed
+	"2020"	"2020"	"35-39 years"	"35-39"	"American Indian or Alaska Native"	"1002-5"	"Male"	"M"	23	154603	14.9
+	"2020"	"2020"	"35-39 years"	"35-39"	"Asian"	"A"	"Female"	"F"	Suppressed	878383	Suppressed
+	"2020"	"2020"	"35-39 years"	"35-39"	"Asian"	"A"	"Male"	"M"	22	796584	2.8
+	"2020"	"2020"	"35-39 years"	"35-39"	"Black or African American"	"2054-5"	"Female"	"F"	144	1567523	9.2
+	"2020"	"2020"	"35-39 years"	"35-39"	"Black or African American"	"2054-5"	"Male"	"M"	1067	1447972	73.7
+	"2020"	"2020"	"35-39 years"	"35-39"	"Native Hawaiian or Other Pacific Islander"	"NHOPI"	"Female"	"F"	Suppressed	32672	Suppressed
+	"2020"	"2020"	"35-39 years"	"35-39"	"Native Hawaiian or Other Pacific Islander"	"NHOPI"	"Male"	"M"	Suppressed	36089	Suppressed
+	"2020"	"2020"	"35-39 years"	"35-39"	"White"	"2106-3"	"Female"	"F"	155	8004302	1.9
+	"2020"	"2020"	"35-39 years"	"35-39"	"White"	"2106-3"	"Male"	"M"	653	8260740	7.9
+	"2020"	"2020"	"35-39 years"	"35-39"	"More than one race"	"M"	"Female"	"F"	Suppressed	263764	Suppressed
+	"2020"	"2020"	"35-39 years"	"35-39"	"More than one race"	"M"	"Male"	"M"	17	241600	Unreliable
+	"2020"	"2020"	"40-44 years"	"40-44"	"American Indian or Alaska Native"	"1002-5"	"Female"	"F"	Suppressed	132423	Suppressed
+	"2020"	"2020"	"40-44 years"	"40-44"	"American Indian or Alaska Native"	"1002-5"	"Male"	"M"	14	140174	Unreliable
+	"2020"	"2020"	"40-44 years"	"40-44"	"Asian"	"A"	"Female"	"F"	Suppressed	803834	Suppressed
+	"2020"	"2020"	"40-44 years"	"40-44"	"Asian"	"A"	"Male"	"M"	Suppressed	702810	Suppressed
+	"2020"	"2020"	"40-44 years"	"40-44"	"Black or African American"	"2054-5"	"Female"	"F"	107	1478704	7.2
+	"2020"	"2020"	"40-44 years"	"40-44"	"Black or African American"	"2054-5"	"Male"	"M"	705	1325942	53.2
+	"2020"	"2020"	"40-44 years"	"40-44"	"Native Hawaiian or Other Pacific Islander"	"NHOPI"	"Female"	"F"	Suppressed	28677	Suppressed
+	"2020"	"2020"	"40-44 years"	"40-44"	"Native Hawaiian or Other Pacific Islander"	"NHOPI"	"Male"	"M"	Suppressed	30615	Suppressed
+	"2020"	"2020"	"40-44 years"	"40-44"	"White"	"2106-3"	"Female"	"F"	120	7529611	1.6
+	"2020"	"2020"	"40-44 years"	"40-44"	"White"	"2106-3"	"Male"	"M"	466	7703392	6.0
+	"2020"	"2020"	"40-44 years"	"40-44"	"More than one race"	"M"	"Female"	"F"	Suppressed	226359	Suppressed
+	"2020"	"2020"	"40-44 years"	"40-44"	"More than one race"	"M"	"Male"	"M"	11	205347	Unreliable
+	"2020"	"2020"	"45-49 years"	"45-49"	"American Indian or Alaska Native"	"1002-5"	"Female"	"F"	Suppressed	125266	Suppressed
+	"2020"	"2020"	"45-49 years"	"45-49"	"American Indian or Alaska Native"	"1002-5"	"Male"	"M"	10	128938	Unreliable
+	"2020"	"2020"	"45-49 years"	"45-49"	"Asian"	"A"	"Female"	"F"	Suppressed	777155	Suppressed
+	"2020"	"2020"	"45-49 years"	"45-49"	"Asian"	"A"	"Male"	"M"	Suppressed	682910	Suppressed
+	"2020"	"2020"	"45-49 years"	"45-49"	"Black or African American"	"2054-5"	"Female"	"F"	64	1431378	4.5
+	"2020"	"2020"	"45-49 years"	"45-49"	"Black or African American"	"2054-5"	"Male"	"M"	473	1256846	37.6
+	"2020"	"2020"	"45-49 years"	"45-49"	"Native Hawaiian or Other Pacific Islander"	"NHOPI"	"Female"	"F"	0	24785	Unreliable
+	"2020"	"2020"	"45-49 years"	"45-49"	"Native Hawaiian or Other Pacific Islander"	"NHOPI"	"Male"	"M"	Suppressed	25986	Suppressed
+	"2020"	"2020"	"45-49 years"	"45-49"	"White"	"2106-3"	"Female"	"F"	113	7549616	1.5
+	"2020"	"2020"	"45-49 years"	"45-49"	"White"	"2106-3"	"Male"	"M"	353	7608693	4.6
+	"2020"	"2020"	"45-49 years"	"45-49"	"More than one race"	"M"	"Female"	"F"	Suppressed	189502	Suppressed
+	"2020"	"2020"	"45-49 years"	"45-49"	"More than one race"	"M"	"Male"	"M"	Suppressed	169531	Suppressed
+	"2020"	"2020"	"50-54 years"	"50-54"	"American Indian or Alaska Native"	"1002-5"	"Female"	"F"	Suppressed	119690	Suppressed
+	"2020"	"2020"	"50-54 years"	"50-54"	"American Indian or Alaska Native"	"1002-5"	"Male"	"M"	Suppressed	121326	Suppressed
+	"2020"	"2020"	"50-54 years"	"50-54"	"Asian"	"A"	"Female"	"F"	Suppressed	680122	Suppressed
+	"2020"	"2020"	"50-54 years"	"50-54"	"Asian"	"A"	"Male"	"M"	11	591319	Unreliable
+	"2020"	"2020"	"50-54 years"	"50-54"	"Black or African American"	"2054-5"	"Female"	"F"	53	1419284	3.7
+	"2020"	"2020"	"50-54 years"	"50-54"	"Black or African American"	"2054-5"	"Male"	"M"	295	1246081	23.7
+	"2020"	"2020"	"50-54 years"	"50-54"	"Native Hawaiian or Other Pacific Islander"	"NHOPI"	"Female"	"F"	Suppressed	23566	Suppressed
+	"2020"	"2020"	"50-54 years"	"50-54"	"Native Hawaiian or Other Pacific Islander"	"NHOPI"	"Male"	"M"	Suppressed	23461	Suppressed
+	"2020"	"2020"	"50-54 years"	"50-54"	"White"	"2106-3"	"Female"	"F"	85	7936877	1.1
+	"2020"	"2020"	"50-54 years"	"50-54"	"White"	"2106-3"	"Male"	"M"	275	7921383	3.5
+	"2020"	"2020"	"50-54 years"	"50-54"	"More than one race"	"M"	"Female"	"F"	Suppressed	164200	Suppressed
+	"2020"	"2020"	"50-54 years"	"50-54"	"More than one race"	"M"	"Male"	"M"	Suppressed	148218	Suppressed
+	"2020"	"2020"	"55-59 years"	"55-59"	"American Indian or Alaska Native"	"1002-5"	"Female"	"F"	Suppressed	121916	Suppressed
+	"2020"	"2020"	"55-59 years"	"55-59"	"American Indian or Alaska Native"	"1002-5"	"Male"	"M"	Suppressed	117458	Suppressed
+	"2020"	"2020"	"55-59 years"	"55-59"	"Asian"	"A"	"Female"	"F"	Suppressed	620933	Suppressed
+	"2020"	"2020"	"55-59 years"	"55-59"	"Asian"	"A"	"Male"	"M"	Suppressed	531410	Suppressed
+	"2020"	"2020"	"55-59 years"	"55-59"	"Black or African American"	"2054-5"	"Female"	"F"	36	1463390	2.5
+	"2020"	"2020"	"55-59 years"	"55-59"	"Black or African American"	"2054-5"	"Male"	"M"	220	1259684	17.5
+	"2020"	"2020"	"55-59 years"	"55-59"	"Native Hawaiian or Other Pacific Islander"	"NHOPI"	"Female"	"F"	0	22415	Unreliable
+	"2020"	"2020"	"55-59 years"	"55-59"	"Native Hawaiian or Other Pacific Islander"	"NHOPI"	"Male"	"M"	Suppressed	21586	Suppressed
+	"2020"	"2020"	"55-59 years"	"55-59"	"White"	"2106-3"	"Female"	"F"	90	8707436	1.0
+	"2020"	"2020"	"55-59 years"	"55-59"	"White"	"2106-3"	"Male"	"M"	219	8443960	2.6
+	"2020"	"2020"	"55-59 years"	"55-59"	"More than one race"	"M"	"Female"	"F"	Suppressed	155081	Suppressed
+	"2020"	"2020"	"55-59 years"	"55-59"	"More than one race"	"M"	"Male"	"M"	Suppressed	137830	Suppressed
+	"2020"	"2020"	"60-64 years "	"60-64"	"American Indian or Alaska Native"	"1002-5"	"Female"	"F"	Suppressed	109672	Suppressed
+	"2020"	"2020"	"60-64 years "	"60-64"	"American Indian or Alaska Native"	"1002-5"	"Male"	"M"	Suppressed	100847	Suppressed
+	"2020"	"2020"	"60-64 years "	"60-64"	"Asian"	"A"	"Female"	"F"	Suppressed	571851	Suppressed
+	"2020"	"2020"	"60-64 years "	"60-64"	"Asian"	"A"	"Male"	"M"	Suppressed	470592	Suppressed
+	"2020"	"2020"	"60-64 years "	"60-64"	"Black or African American"	"2054-5"	"Female"	"F"	31	1361520	2.3
+	"2020"	"2020"	"60-64 years "	"60-64"	"Black or African American"	"2054-5"	"Male"	"M"	138	1131562	12.2
+	"2020"	"2020"	"60-64 years "	"60-64"	"Native Hawaiian or Other Pacific Islander"	"NHOPI"	"Female"	"F"	0	18785	Unreliable
+	"2020"	"2020"	"60-64 years "	"60-64"	"Native Hawaiian or Other Pacific Islander"	"NHOPI"	"Male"	"M"	Suppressed	18143	Suppressed
+	"2020"	"2020"	"60-64 years "	"60-64"	"White"	"2106-3"	"Female"	"F"	63	8625422	0.7
+	"2020"	"2020"	"60-64 years "	"60-64"	"White"	"2106-3"	"Male"	"M"	158	8135492	1.9
+	"2020"	"2020"	"60-64 years "	"60-64"	"More than one race"	"M"	"Female"	"F"	Suppressed	135822	Suppressed
+	"2020"	"2020"	"60-64 years "	"60-64"	"More than one race"	"M"	"Male"	"M"	Suppressed	120870	Suppressed
+	"2020"	"2020"	"65-69 years"	"65-69"	"American Indian or Alaska Native"	"1002-5"	"Female"	"F"	0	84501	Unreliable
+	"2020"	"2020"	"65-69 years"	"65-69"	"American Indian or Alaska Native"	"1002-5"	"Male"	"M"	Suppressed	74682	Suppressed
+	"2020"	"2020"	"65-69 years"	"65-69"	"Asian"	"A"	"Female"	"F"	Suppressed	495782	Suppressed
+	"2020"	"2020"	"65-69 years"	"65-69"	"Asian"	"A"	"Male"	"M"	Suppressed	388348	Suppressed
+	"2020"	"2020"	"65-69 years"	"65-69"	"Black or African American"	"2054-5"	"Female"	"F"	20	1099867	1.8
+	"2020"	"2020"	"65-69 years"	"65-69"	"Black or African American"	"2054-5"	"Male"	"M"	65	847727	7.7
+	"2020"	"2020"	"65-69 years"	"65-69"	"Native Hawaiian or Other Pacific Islander"	"NHOPI"	"Female"	"F"	0	14621	Unreliable
+	"2020"	"2020"	"65-69 years"	"65-69"	"Native Hawaiian or Other Pacific Islander"	"NHOPI"	"Male"	"M"	Suppressed	13136	Suppressed
+	"2020"	"2020"	"65-69 years"	"65-69"	"White"	"2106-3"	"Female"	"F"	51	7684534	0.7
+	"2020"	"2020"	"65-69 years"	"65-69"	"White"	"2106-3"	"Male"	"M"	85	6976071	1.2
+	"2020"	"2020"	"65-69 years"	"65-69"	"More than one race"	"M"	"Female"	"F"	0	104011	Unreliable
+	"2020"	"2020"	"65-69 years"	"65-69"	"More than one race"	"M"	"Male"	"M"	0	90387	Unreliable
+	"2020"	"2020"	"70-74 years"	"70-74"	"American Indian or Alaska Native"	"1002-5"	"Female"	"F"	Suppressed	61581	Suppressed
+	"2020"	"2020"	"70-74 years"	"70-74"	"American Indian or Alaska Native"	"1002-5"	"Male"	"M"	0	54260	Unreliable
+	"2020"	"2020"	"70-74 years"	"70-74"	"Asian"	"A"	"Female"	"F"	Suppressed	395039	Suppressed
+	"2020"	"2020"	"70-74 years"	"70-74"	"Asian"	"A"	"Male"	"M"	Suppressed	307173	Suppressed
+	"2020"	"2020"	"70-74 years"	"70-74"	"Black or African American"	"2054-5"	"Female"	"F"	14	823223	Unreliable
+	"2020"	"2020"	"70-74 years"	"70-74"	"Black or African American"	"2054-5"	"Male"	"M"	25	599043	4.2
+	"2020"	"2020"	"70-74 years"	"70-74"	"Native Hawaiian or Other Pacific Islander"	"NHOPI"	"Female"	"F"	0	10758	Unreliable
+	"2020"	"2020"	"70-74 years"	"70-74"	"Native Hawaiian or Other Pacific Islander"	"NHOPI"	"Male"	"M"	0	10012	Unreliable
+	"2020"	"2020"	"70-74 years"	"70-74"	"White"	"2106-3"	"Female"	"F"	33	6514879	0.5
+	"2020"	"2020"	"70-74 years"	"70-74"	"White"	"2106-3"	"Male"	"M"	48	5757502	0.8
+	"2020"	"2020"	"70-74 years"	"70-74"	"More than one race"	"M"	"Female"	"F"	0	77062	Unreliable
+	"2020"	"2020"	"70-74 years"	"70-74"	"More than one race"	"M"	"Male"	"M"	Suppressed	65199	Suppressed
+	"2020"	"2020"	"75-79 years"	"75-79"	"American Indian or Alaska Native"	"1002-5"	"Female"	"F"	0	38969	Unreliable
+	"2020"	"2020"	"75-79 years"	"75-79"	"American Indian or Alaska Native"	"1002-5"	"Male"	"M"	Suppressed	32151	Suppressed
+	"2020"	"2020"	"75-79 years"	"75-79"	"Asian"	"A"	"Female"	"F"	0	255256	Unreliable
+	"2020"	"2020"	"75-79 years"	"75-79"	"Asian"	"A"	"Male"	"M"	0	199672	Unreliable
+	"2020"	"2020"	"75-79 years"	"75-79"	"Black or African American"	"2054-5"	"Female"	"F"	Suppressed	537031	Suppressed
+	"2020"	"2020"	"75-79 years"	"75-79"	"Black or African American"	"2054-5"	"Male"	"M"	14	356996	Unreliable
+	"2020"	"2020"	"75-79 years"	"75-79"	"Native Hawaiian or Other Pacific Islander"	"NHOPI"	"Female"	"F"	0	6622	Unreliable
+	"2020"	"2020"	"75-79 years"	"75-79"	"Native Hawaiian or Other Pacific Islander"	"NHOPI"	"Male"	"M"	0	5772	Unreliable
+	"2020"	"2020"	"75-79 years"	"75-79"	"White"	"2106-3"	"Female"	"F"	48	4625198	1.0
+	"2020"	"2020"	"75-79 years"	"75-79"	"White"	"2106-3"	"Male"	"M"	32	3839390	0.8
+	"2020"	"2020"	"75-79 years"	"75-79"	"More than one race"	"M"	"Female"	"F"	0	50073	Unreliable
+	"2020"	"2020"	"75-79 years"	"75-79"	"More than one race"	"M"	"Male"	"M"	0	39703	Unreliable
+	"2020"	"2020"	"80-84 years"	"80-84"	"American Indian or Alaska Native"	"1002-5"	"Female"	"F"	0	24740	Unreliable
+	"2020"	"2020"	"80-84 years"	"80-84"	"American Indian or Alaska Native"	"1002-5"	"Male"	"M"	0	18608	Unreliable
+	"2020"	"2020"	"80-84 years"	"80-84"	"Asian"	"A"	"Female"	"F"	0	172616	Unreliable
+	"2020"	"2020"	"80-84 years"	"80-84"	"Asian"	"A"	"Male"	"M"	0	131903	Unreliable
+	"2020"	"2020"	"80-84 years"	"80-84"	"Black or African American"	"2054-5"	"Female"	"F"	Suppressed	359598	Suppressed
+	"2020"	"2020"	"80-84 years"	"80-84"	"Black or African American"	"2054-5"	"Male"	"M"	Suppressed	212937	Suppressed
+	"2020"	"2020"	"80-84 years"	"80-84"	"Native Hawaiian or Other Pacific Islander"	"NHOPI"	"Female"	"F"	0	4358	Unreliable
+	"2020"	"2020"	"80-84 years"	"80-84"	"Native Hawaiian or Other Pacific Islander"	"NHOPI"	"Male"	"M"	0	3352	Unreliable
+	"2020"	"2020"	"80-84 years"	"80-84"	"White"	"2106-3"	"Female"	"F"	25	3122283	0.8
+	"2020"	"2020"	"80-84 years"	"80-84"	"White"	"2106-3"	"Male"	"M"	18	2359191	Unreliable
+	"2020"	"2020"	"80-84 years"	"80-84"	"More than one race"	"M"	"Female"	"F"	0	31528	Unreliable
+	"2020"	"2020"	"80-84 years"	"80-84"	"More than one race"	"M"	"Male"	"M"	0	23600	Unreliable
+	"2020"	"2020"	"85-89 years"	"85-89"	"American Indian or Alaska Native"	"1002-5"	"Female"	"F"	0	Not Applicable	Not Applicable
+	"2020"	"2020"	"85-89 years"	"85-89"	"American Indian or Alaska Native"	"1002-5"	"Male"	"M"	0	Not Applicable	Not Applicable
+	"2020"	"2020"	"85-89 years"	"85-89"	"Asian"	"A"	"Female"	"F"	0	Not Applicable	Not Applicable
+	"2020"	"2020"	"85-89 years"	"85-89"	"Asian"	"A"	"Male"	"M"	0	Not Applicable	Not Applicable
+	"2020"	"2020"	"85-89 years"	"85-89"	"Black or African American"	"2054-5"	"Female"	"F"	Suppressed	Not Applicable	Not Applicable
+	"2020"	"2020"	"85-89 years"	"85-89"	"Black or African American"	"2054-5"	"Male"	"M"	Suppressed	Not Applicable	Not Applicable
+	"2020"	"2020"	"85-89 years"	"85-89"	"Native Hawaiian or Other Pacific Islander"	"NHOPI"	"Female"	"F"	0	Not Applicable	Not Applicable
+	"2020"	"2020"	"85-89 years"	"85-89"	"Native Hawaiian or Other Pacific Islander"	"NHOPI"	"Male"	"M"	0	Not Applicable	Not Applicable
+	"2020"	"2020"	"85-89 years"	"85-89"	"White"	"2106-3"	"Female"	"F"	11	Not Applicable	Not Applicable
+	"2020"	"2020"	"85-89 years"	"85-89"	"White"	"2106-3"	"Male"	"M"	10	Not Applicable	Not Applicable
+	"2020"	"2020"	"85-89 years"	"85-89"	"More than one race"	"M"	"Female"	"F"	0	Not Applicable	Not Applicable
+	"2020"	"2020"	"85-89 years"	"85-89"	"More than one race"	"M"	"Male"	"M"	0	Not Applicable	Not Applicable
+	"2020"	"2020"	"90-94 years"	"90-94"	"American Indian or Alaska Native"	"1002-5"	"Female"	"F"	0	Not Applicable	Not Applicable
+	"2020"	"2020"	"90-94 years"	"90-94"	"American Indian or Alaska Native"	"1002-5"	"Male"	"M"	0	Not Applicable	Not Applicable
+	"2020"	"2020"	"90-94 years"	"90-94"	"Asian"	"A"	"Female"	"F"	0	Not Applicable	Not Applicable
+	"2020"	"2020"	"90-94 years"	"90-94"	"Asian"	"A"	"Male"	"M"	0	Not Applicable	Not Applicable
+	"2020"	"2020"	"90-94 years"	"90-94"	"Black or African American"	"2054-5"	"Female"	"F"	0	Not Applicable	Not Applicable
+	"2020"	"2020"	"90-94 years"	"90-94"	"Black or African American"	"2054-5"	"Male"	"M"	Suppressed	Not Applicable	Not Applicable
+	"2020"	"2020"	"90-94 years"	"90-94"	"Native Hawaiian or Other Pacific Islander"	"NHOPI"	"Female"	"F"	0	Not Applicable	Not Applicable
+	"2020"	"2020"	"90-94 years"	"90-94"	"Native Hawaiian or Other Pacific Islander"	"NHOPI"	"Male"	"M"	0	Not Applicable	Not Applicable
+	"2020"	"2020"	"90-94 years"	"90-94"	"White"	"2106-3"	"Female"	"F"	Suppressed	Not Applicable	Not Applicable
+	"2020"	"2020"	"90-94 years"	"90-94"	"White"	"2106-3"	"Male"	"M"	Suppressed	Not Applicable	Not Applicable
+	"2020"	"2020"	"90-94 years"	"90-94"	"More than one race"	"M"	"Female"	"F"	0	Not Applicable	Not Applicable
+	"2020"	"2020"	"90-94 years"	"90-94"	"More than one race"	"M"	"Male"	"M"	0	Not Applicable	Not Applicable
+	"2020"	"2020"	"95-99 years"	"95-99"	"American Indian or Alaska Native"	"1002-5"	"Female"	"F"	0	Not Applicable	Not Applicable
+	"2020"	"2020"	"95-99 years"	"95-99"	"American Indian or Alaska Native"	"1002-5"	"Male"	"M"	0	Not Applicable	Not Applicable
+	"2020"	"2020"	"95-99 years"	"95-99"	"Asian"	"A"	"Female"	"F"	0	Not Applicable	Not Applicable
+	"2020"	"2020"	"95-99 years"	"95-99"	"Asian"	"A"	"Male"	"M"	0	Not Applicable	Not Applicable
+	"2020"	"2020"	"95-99 years"	"95-99"	"Black or African American"	"2054-5"	"Female"	"F"	Suppressed	Not Applicable	Not Applicable
+	"2020"	"2020"	"95-99 years"	"95-99"	"Black or African American"	"2054-5"	"Male"	"M"	0	Not Applicable	Not Applicable
+	"2020"	"2020"	"95-99 years"	"95-99"	"Native Hawaiian or Other Pacific Islander"	"NHOPI"	"Female"	"F"	0	Not Applicable	Not Applicable
+	"2020"	"2020"	"95-99 years"	"95-99"	"Native Hawaiian or Other Pacific Islander"	"NHOPI"	"Male"	"M"	0	Not Applicable	Not Applicable
+	"2020"	"2020"	"95-99 years"	"95-99"	"White"	"2106-3"	"Female"	"F"	Suppressed	Not Applicable	Not Applicable
+	"2020"	"2020"	"95-99 years"	"95-99"	"White"	"2106-3"	"Male"	"M"	0	Not Applicable	Not Applicable
+	"2020"	"2020"	"95-99 years"	"95-99"	"More than one race"	"M"	"Female"	"F"	0	Not Applicable	Not Applicable
+	"2020"	"2020"	"95-99 years"	"95-99"	"More than one race"	"M"	"Male"	"M"	0	Not Applicable	Not Applicable
+	"2020"	"2020"	"100+ years"	"100+"	"American Indian or Alaska Native"	"1002-5"	"Female"	"F"	0	Not Applicable	Not Applicable
+	"2020"	"2020"	"100+ years"	"100+"	"American Indian or Alaska Native"	"1002-5"	"Male"	"M"	0	Not Applicable	Not Applicable
+	"2020"	"2020"	"100+ years"	"100+"	"Asian"	"A"	"Female"	"F"	0	Not Applicable	Not Applicable
+	"2020"	"2020"	"100+ years"	"100+"	"Asian"	"A"	"Male"	"M"	0	Not Applicable	Not Applicable
+	"2020"	"2020"	"100+ years"	"100+"	"Black or African American"	"2054-5"	"Female"	"F"	0	Not Applicable	Not Applicable
+	"2020"	"2020"	"100+ years"	"100+"	"Black or African American"	"2054-5"	"Male"	"M"	0	Not Applicable	Not Applicable
+	"2020"	"2020"	"100+ years"	"100+"	"Native Hawaiian or Other Pacific Islander"	"NHOPI"	"Female"	"F"	0	Not Applicable	Not Applicable
+	"2020"	"2020"	"100+ years"	"100+"	"Native Hawaiian or Other Pacific Islander"	"NHOPI"	"Male"	"M"	0	Not Applicable	Not Applicable
+	"2020"	"2020"	"100+ years"	"100+"	"White"	"2106-3"	"Female"	"F"	0	Not Applicable	Not Applicable
+	"2020"	"2020"	"100+ years"	"100+"	"White"	"2106-3"	"Male"	"M"	0	Not Applicable	Not Applicable
+	"2020"	"2020"	"100+ years"	"100+"	"More than one race"	"M"	"Female"	"F"	0	Not Applicable	Not Applicable
+	"2020"	"2020"	"100+ years"	"100+"	"More than one race"	"M"	"Male"	"M"	0	Not Applicable	Not Applicable
+	"2020"	"2020"	"Not Stated"	"NS"	"American Indian or Alaska Native"	"1002-5"	"Female"	"F"	0	Not Applicable	Not Applicable
+	"2020"	"2020"	"Not Stated"	"NS"	"American Indian or Alaska Native"	"1002-5"	"Male"	"M"	0	Not Applicable	Not Applicable
+	"2020"	"2020"	"Not Stated"	"NS"	"Asian"	"A"	"Female"	"F"	0	Not Applicable	Not Applicable
+	"2020"	"2020"	"Not Stated"	"NS"	"Asian"	"A"	"Male"	"M"	0	Not Applicable	Not Applicable
+	"2020"	"2020"	"Not Stated"	"NS"	"Black or African American"	"2054-5"	"Female"	"F"	0	Not Applicable	Not Applicable
+	"2020"	"2020"	"Not Stated"	"NS"	"Black or African American"	"2054-5"	"Male"	"M"	0	Not Applicable	Not Applicable
+	"2020"	"2020"	"Not Stated"	"NS"	"Native Hawaiian or Other Pacific Islander"	"NHOPI"	"Female"	"F"	0	Not Applicable	Not Applicable
+	"2020"	"2020"	"Not Stated"	"NS"	"Native Hawaiian or Other Pacific Islander"	"NHOPI"	"Male"	"M"	0	Not Applicable	Not Applicable
+	"2020"	"2020"	"Not Stated"	"NS"	"White"	"2106-3"	"Female"	"F"	0	Not Applicable	Not Applicable
+	"2020"	"2020"	"Not Stated"	"NS"	"White"	"2106-3"	"Male"	"M"	Suppressed	Not Applicable	Not Applicable
+	"2020"	"2020"	"Not Stated"	"NS"	"More than one race"	"M"	"Female"	"F"	0	Not Applicable	Not Applicable
+	"2020"	"2020"	"Not Stated"	"NS"	"More than one race"	"M"	"Male"	"M"	0	Not Applicable	Not Applicable
+	"2021 "	"2021"	"< 1 year"	"1"	"American Indian or Alaska Native"	"1002-5"	"Female"	"F"	0	34011	Unreliable
+	"2021 "	"2021"	"< 1 year"	"1"	"American Indian or Alaska Native"	"1002-5"	"Male"	"M"	0	35189	Unreliable
+	"2021 "	"2021"	"< 1 year"	"1"	"Asian"	"A"	"Female"	"F"	0	100438	Unreliable
+	"2021 "	"2021"	"< 1 year"	"1"	"Asian"	"A"	"Male"	"M"	0	106562	Unreliable
+	"2021 "	"2021"	"< 1 year"	"1"	"Black or African American"	"2054-5"	"Female"	"F"	Suppressed	281768	Suppressed
+	"2021 "	"2021"	"< 1 year"	"1"	"Black or African American"	"2054-5"	"Male"	"M"	Suppressed	291911	Suppressed
+	"2021 "	"2021"	"< 1 year"	"1"	"Native Hawaiian or Other Pacific Islander"	"NHOPI"	"Female"	"F"	0	6596	Unreliable
+	"2021 "	"2021"	"< 1 year"	"1"	"Native Hawaiian or Other Pacific Islander"	"NHOPI"	"Male"	"M"	0	6972	Unreliable
+	"2021 "	"2021"	"< 1 year"	"1"	"White"	"2106-3"	"Female"	"F"	Suppressed	1203312	Suppressed
+	"2021 "	"2021"	"< 1 year"	"1"	"White"	"2106-3"	"Male"	"M"	Suppressed	1259238	Suppressed
+	"2021 "	"2021"	"< 1 year"	"1"	"More than one race"	"M"	"Female"	"F"	0	116866	Unreliable
+	"2021 "	"2021"	"< 1 year"	"1"	"More than one race"	"M"	"Male"	"M"	Suppressed	121630	Suppressed
+	"2021 "	"2021"	"1-4 years"	"1-4"	"American Indian or Alaska Native"	"1002-5"	"Female"	"F"	Suppressed	138218	Suppressed
+	"2021 "	"2021"	"1-4 years"	"1-4"	"American Indian or Alaska Native"	"1002-5"	"Male"	"M"	0	143828	Unreliable
+	"2021 "	"2021"	"1-4 years"	"1-4"	"Asian"	"A"	"Female"	"F"	0	448537	Unreliable
+	"2021 "	"2021"	"1-4 years"	"1-4"	"Asian"	"A"	"Male"	"M"	Suppressed	477901	Suppressed
+	"2021 "	"2021"	"1-4 years"	"1-4"	"Black or African American"	"2054-5"	"Female"	"F"	19	1184102	Unreliable
+	"2021 "	"2021"	"1-4 years"	"1-4"	"Black or African American"	"2054-5"	"Male"	"M"	26	1216987	2.1
+	"2021 "	"2021"	"1-4 years"	"1-4"	"Native Hawaiian or Other Pacific Islander"	"NHOPI"	"Female"	"F"	0	27564	Unreliable
+	"2021 "	"2021"	"1-4 years"	"1-4"	"Native Hawaiian or Other Pacific Islander"	"NHOPI"	"Male"	"M"	0	29170	Unreliable
+	"2021 "	"2021"	"1-4 years"	"1-4"	"White"	"2106-3"	"Female"	"F"	Suppressed	5180594	Suppressed
+	"2021 "	"2021"	"1-4 years"	"1-4"	"White"	"2106-3"	"Male"	"M"	14	5431717	Unreliable
+	"2021 "	"2021"	"1-4 years"	"1-4"	"More than one race"	"M"	"Female"	"F"	0	480980	Unreliable
+	"2021 "	"2021"	"1-4 years"	"1-4"	"More than one race"	"M"	"Male"	"M"	Suppressed	503247	Suppressed
+	"2021 "	"2021"	"5-9 years"	"5-9"	"American Indian or Alaska Native"	"1002-5"	"Female"	"F"	0	171608	Unreliable
+	"2021 "	"2021"	"5-9 years"	"5-9"	"American Indian or Alaska Native"	"1002-5"	"Male"	"M"	0	177811	Unreliable
+	"2021 "	"2021"	"5-9 years"	"5-9"	"Asian"	"A"	"Female"	"F"	Suppressed	594702	Suppressed
+	"2021 "	"2021"	"5-9 years"	"5-9"	"Asian"	"A"	"Male"	"M"	Suppressed	630097	Suppressed
+	"2021 "	"2021"	"5-9 years"	"5-9"	"Black or African American"	"2054-5"	"Female"	"F"	35	1534294	2.3
+	"2021 "	"2021"	"5-9 years"	"5-9"	"Black or African American"	"2054-5"	"Male"	"M"	32	1575292	2.0
+	"2021 "	"2021"	"5-9 years"	"5-9"	"Native Hawaiian or Other Pacific Islander"	"NHOPI"	"Female"	"F"	0	34108	Unreliable
+	"2021 "	"2021"	"5-9 years"	"5-9"	"Native Hawaiian or Other Pacific Islander"	"NHOPI"	"Male"	"M"	0	35483	Unreliable
+	"2021 "	"2021"	"5-9 years"	"5-9"	"White"	"2106-3"	"Female"	"F"	Suppressed	6972236	Suppressed
+	"2021 "	"2021"	"5-9 years"	"5-9"	"White"	"2106-3"	"Male"	"M"	23	7321723	0.3
+	"2021 "	"2021"	"5-9 years"	"5-9"	"More than one race"	"M"	"Female"	"F"	Suppressed	608442	Suppressed
+	"2021 "	"2021"	"5-9 years"	"5-9"	"More than one race"	"M"	"Male"	"M"	Suppressed	635752	Suppressed
+	"2021 "	"2021"	"10-14 years"	"10-14"	"American Indian or Alaska Native"	"1002-5"	"Female"	"F"	Suppressed	169602	Suppressed
+	"2021 "	"2021"	"10-14 years"	"10-14"	"American Indian or Alaska Native"	"1002-5"	"Male"	"M"	Suppressed	176871	Suppressed
+	"2021 "	"2021"	"10-14 years"	"10-14"	"Asian"	"A"	"Female"	"F"	Suppressed	570978	Suppressed
+	"2021 "	"2021"	"10-14 years"	"10-14"	"Asian"	"A"	"Male"	"M"	0	599544	Unreliable
+	"2021 "	"2021"	"10-14 years"	"10-14"	"Black or African American"	"2054-5"	"Female"	"F"	38	1607019	2.4
+	"2021 "	"2021"	"10-14 years"	"10-14"	"Black or African American"	"2054-5"	"Male"	"M"	117	1662769	7.0
+	"2021 "	"2021"	"10-14 years"	"10-14"	"Native Hawaiian or Other Pacific Islander"	"NHOPI"	"Female"	"F"	0	32168	Unreliable
+	"2021 "	"2021"	"10-14 years"	"10-14"	"Native Hawaiian or Other Pacific Islander"	"NHOPI"	"Male"	"M"	0	33088	Unreliable
+	"2021 "	"2021"	"10-14 years"	"10-14"	"White"	"2106-3"	"Female"	"F"	23	7489399	0.3
+	"2021 "	"2021"	"10-14 years"	"10-14"	"White"	"2106-3"	"Male"	"M"	59	7900086	0.7
+	"2021 "	"2021"	"10-14 years"	"10-14"	"More than one race"	"M"	"Female"	"F"	Suppressed	590395	Suppressed
+	"2021 "	"2021"	"10-14 years"	"10-14"	"More than one race"	"M"	"Male"	"M"	Suppressed	615865	Suppressed
+	"2021 "	"2021"	"15-19 years"	"15-19"	"American Indian or Alaska Native"	"1002-5"	"Female"	"F"	Suppressed	165222	Suppressed
+	"2021 "	"2021"	"15-19 years"	"15-19"	"American Indian or Alaska Native"	"1002-5"	"Male"	"M"	19	171863	Unreliable
+	"2021 "	"2021"	"15-19 years"	"15-19"	"Asian"	"A"	"Female"	"F"	Suppressed	590269	Suppressed
+	"2021 "	"2021"	"15-19 years"	"15-19"	"Asian"	"A"	"Male"	"M"	16	597143	Unreliable
+	"2021 "	"2021"	"15-19 years"	"15-19"	"Black or African American"	"2054-5"	"Female"	"F"	206	1575814	13.1
+	"2021 "	"2021"	"15-19 years"	"15-19"	"Black or African American"	"2054-5"	"Male"	"M"	1570	1620922	96.9
+	"2021 "	"2021"	"15-19 years"	"15-19"	"Native Hawaiian or Other Pacific Islander"	"NHOPI"	"Female"	"F"	Suppressed	30440	Suppressed
+	"2021 "	"2021"	"15-19 years"	"15-19"	"Native Hawaiian or Other Pacific Islander"	"NHOPI"	"Male"	"M"	Suppressed	31645	Suppressed
+	"2021 "	"2021"	"15-19 years"	"15-19"	"White"	"2106-3"	"Female"	"F"	107	7675552	1.4
+	"2021 "	"2021"	"15-19 years"	"15-19"	"White"	"2106-3"	"Male"	"M"	621	8081757	7.7
+	"2021 "	"2021"	"15-19 years"	"15-19"	"More than one race"	"M"	"Female"	"F"	12	504393	Unreliable
+	"2021 "	"2021"	"15-19 years"	"15-19"	"More than one race"	"M"	"Male"	"M"	49	519646	9.4
+	"2021 "	"2021"	"20-24 years"	"20-24"	"American Indian or Alaska Native"	"1002-5"	"Female"	"F"	Suppressed	159557	Suppressed
+	"2021 "	"2021"	"20-24 years"	"20-24"	"American Indian or Alaska Native"	"1002-5"	"Male"	"M"	22	164825	13.3
+	"2021 "	"2021"	"20-24 years"	"20-24"	"Asian"	"A"	"Female"	"F"	11	629634	Unreliable
+	"2021 "	"2021"	"20-24 years"	"20-24"	"Asian"	"A"	"Male"	"M"	24	636521	3.8
+	"2021 "	"2021"	"20-24 years"	"20-24"	"Black or African American"	"2054-5"	"Female"	"F"	282	1616880	17.4
+	"2021 "	"2021"	"20-24 years"	"20-24"	"Black or African American"	"2054-5"	"Male"	"M"	2221	1652737	134.4
+	"2021 "	"2021"	"20-24 years"	"20-24"	"Native Hawaiian or Other Pacific Islander"	"NHOPI"	"Female"	"F"	Suppressed	28892	Suppressed
+	"2021 "	"2021"	"20-24 years"	"20-24"	"Native Hawaiian or Other Pacific Islander"	"NHOPI"	"Male"	"M"	Suppressed	30703	Suppressed
+	"2021 "	"2021"	"20-24 years"	"20-24"	"White"	"2106-3"	"Female"	"F"	145	7678520	1.9
+	"2021 "	"2021"	"20-24 years"	"20-24"	"White"	"2106-3"	"Male"	"M"	804	8040550	10.0
+	"2021 "	"2021"	"20-24 years"	"20-24"	"More than one race"	"M"	"Female"	"F"	19	437276	Unreliable
+	"2021 "	"2021"	"20-24 years"	"20-24"	"More than one race"	"M"	"Male"	"M"	55	447902	12.3
+	"2021 "	"2021"	"25-29 years"	"25-29"	"American Indian or Alaska Native"	"1002-5"	"Female"	"F"	Suppressed	162700	Suppressed
+	"2021 "	"2021"	"25-29 years"	"25-29"	"American Indian or Alaska Native"	"1002-5"	"Male"	"M"	30	169018	17.7
+	"2021 "	"2021"	"25-29 years"	"25-29"	"Asian"	"A"	"Female"	"F"	Suppressed	757046	Suppressed
+	"2021 "	"2021"	"25-29 years"	"25-29"	"Asian"	"A"	"Male"	"M"	17	750251	Unreliable
+	"2021 "	"2021"	"25-29 years"	"25-29"	"Black or African American"	"2054-5"	"Female"	"F"	283	1745449	16.2
+	"2021 "	"2021"	"25-29 years"	"25-29"	"Black or African American"	"2054-5"	"Male"	"M"	2145	1769686	121.2
+	"2021 "	"2021"	"25-29 years"	"25-29"	"Native Hawaiian or Other Pacific Islander"	"NHOPI"	"Female"	"F"	Suppressed	31722	Suppressed
+	"2021 "	"2021"	"25-29 years"	"25-29"	"Native Hawaiian or Other Pacific Islander"	"NHOPI"	"Male"	"M"	10	33145	Unreliable
+	"2021 "	"2021"	"25-29 years"	"25-29"	"White"	"2106-3"	"Female"	"F"	197	7930621	2.5
+	"2021 "	"2021"	"25-29 years"	"25-29"	"White"	"2106-3"	"Male"	"M"	839	8267859	10.1
+	"2021 "	"2021"	"25-29 years"	"25-29"	"More than one race"	"M"	"Female"	"F"	11	385881	Unreliable
+	"2021 "	"2021"	"25-29 years"	"25-29"	"More than one race"	"M"	"Male"	"M"	48	389099	12.3
+	"2021 "	"2021"	"30-34 years"	"30-34"	"American Indian or Alaska Native"	"1002-5"	"Female"	"F"	Suppressed	157488	Suppressed
+	"2021 "	"2021"	"30-34 years"	"30-34"	"American Indian or Alaska Native"	"1002-5"	"Male"	"M"	31	172147	18.0
+	"2021 "	"2021"	"30-34 years"	"30-34"	"Asian"	"A"	"Female"	"F"	Suppressed	893990	Suppressed
+	"2021 "	"2021"	"30-34 years"	"30-34"	"Asian"	"A"	"Male"	"M"	19	847740	Unreliable
+	"2021 "	"2021"	"30-34 years"	"30-34"	"Black or African American"	"2054-5"	"Female"	"F"	236	1784200	13.2
+	"2021 "	"2021"	"30-34 years"	"30-34"	"Black or African American"	"2054-5"	"Male"	"M"	1753	1742726	100.6
+	"2021 "	"2021"	"30-34 years"	"30-34"	"Native Hawaiian or Other Pacific Islander"	"NHOPI"	"Female"	"F"	0	34689	Unreliable
+	"2021 "	"2021"	"30-34 years"	"30-34"	"Native Hawaiian or Other Pacific Islander"	"NHOPI"	"Male"	"M"	Suppressed	38346	Suppressed
+	"2021 "	"2021"	"30-34 years"	"30-34"	"White"	"2106-3"	"Female"	"F"	190	8232924	2.3
+	"2021 "	"2021"	"30-34 years"	"30-34"	"White"	"2106-3"	"Male"	"M"	810	8564386	9.5
+	"2021 "	"2021"	"30-34 years"	"30-34"	"More than one race"	"M"	"Female"	"F"	Suppressed	325033	Suppressed
+	"2021 "	"2021"	"30-34 years"	"30-34"	"More than one race"	"M"	"Male"	"M"	24	308959	7.8
+	"2021 "	"2021"	"35-39 years"	"35-39"	"American Indian or Alaska Native"	"1002-5"	"Female"	"F"	Suppressed	145973	Suppressed
+	"2021 "	"2021"	"35-39 years"	"35-39"	"American Indian or Alaska Native"	"1002-5"	"Male"	"M"	22	159554	13.8
+	"2021 "	"2021"	"35-39 years"	"35-39"	"Asian"	"A"	"Female"	"F"	Suppressed	895946	Suppressed
+	"2021 "	"2021"	"35-39 years"	"35-39"	"Asian"	"A"	"Male"	"M"	16	831740	Unreliable
+	"2021 "	"2021"	"35-39 years"	"35-39"	"Black or African American"	"2054-5"	"Female"	"F"	159	1593445	10.0
+	"2021 "	"2021"	"35-39 years"	"35-39"	"Black or African American"	"2054-5"	"Male"	"M"	1182	1501626	78.7
+	"2021 "	"2021"	"35-39 years"	"35-39"	"Native Hawaiian or Other Pacific Islander"	"NHOPI"	"Female"	"F"	Suppressed	33614	Suppressed
+	"2021 "	"2021"	"35-39 years"	"35-39"	"Native Hawaiian or Other Pacific Islander"	"NHOPI"	"Male"	"M"	Suppressed	37333	Suppressed
+	"2021 "	"2021"	"35-39 years"	"35-39"	"White"	"2106-3"	"Female"	"F"	182	8095660	2.2
+	"2021 "	"2021"	"35-39 years"	"35-39"	"White"	"2106-3"	"Male"	"M"	658	8482227	7.8
+	"2021 "	"2021"	"35-39 years"	"35-39"	"More than one race"	"M"	"Female"	"F"	Suppressed	270847	Suppressed
+	"2021 "	"2021"	"35-39 years"	"35-39"	"More than one race"	"M"	"Male"	"M"	15	251353	Unreliable
+	"2021 "	"2021"	"40-44 years"	"40-44"	"American Indian or Alaska Native"	"1002-5"	"Female"	"F"	Suppressed	136490	Suppressed
+	"2021 "	"2021"	"40-44 years"	"40-44"	"American Indian or Alaska Native"	"1002-5"	"Male"	"M"	31	146350	21.2
+	"2021 "	"2021"	"40-44 years"	"40-44"	"Asian"	"A"	"Female"	"F"	Suppressed	826541	Suppressed
+	"2021 "	"2021"	"40-44 years"	"40-44"	"Asian"	"A"	"Male"	"M"	18	735373	Unreliable
+	"2021 "	"2021"	"40-44 years"	"40-44"	"Black or African American"	"2054-5"	"Female"	"F"	116	1526103	7.6
+	"2021 "	"2021"	"40-44 years"	"40-44"	"Black or African American"	"2054-5"	"Male"	"M"	822	1393869	59.0
+	"2021 "	"2021"	"40-44 years"	"40-44"	"Native Hawaiian or Other Pacific Islander"	"NHOPI"	"Female"	"F"	Suppressed	29874	Suppressed
+	"2021 "	"2021"	"40-44 years"	"40-44"	"Native Hawaiian or Other Pacific Islander"	"NHOPI"	"Male"	"M"	Suppressed	32777	Suppressed
+	"2021 "	"2021"	"40-44 years"	"40-44"	"White"	"2106-3"	"Female"	"F"	121	7753805	1.6
+	"2021 "	"2021"	"40-44 years"	"40-44"	"White"	"2106-3"	"Male"	"M"	532	8067661	6.6
+	"2021 "	"2021"	"40-44 years"	"40-44"	"More than one race"	"M"	"Female"	"F"	Suppressed	237943	Suppressed
+	"2021 "	"2021"	"40-44 years"	"40-44"	"More than one race"	"M"	"Male"	"M"	17	217750	Unreliable
+	"2021 "	"2021"	"45-49 years"	"45-49"	"American Indian or Alaska Native"	"1002-5"	"Female"	"F"	Suppressed	124648	Suppressed
+	"2021 "	"2021"	"45-49 years"	"45-49"	"American Indian or Alaska Native"	"1002-5"	"Male"	"M"	12	131317	Unreliable
+	"2021 "	"2021"	"45-49 years"	"45-49"	"Asian"	"A"	"Female"	"F"	Suppressed	786862	Suppressed
+	"2021 "	"2021"	"45-49 years"	"45-49"	"Asian"	"A"	"Male"	"M"	Suppressed	703984	Suppressed
+	"2021 "	"2021"	"45-49 years"	"45-49"	"Black or African American"	"2054-5"	"Female"	"F"	80	1408472	5.7
+	"2021 "	"2021"	"45-49 years"	"45-49"	"Black or African American"	"2054-5"	"Male"	"M"	525	1262390	41.6
+	"2021 "	"2021"	"45-49 years"	"45-49"	"Native Hawaiian or Other Pacific Islander"	"NHOPI"	"Female"	"F"	0	25240	Unreliable
+	"2021 "	"2021"	"45-49 years"	"45-49"	"Native Hawaiian or Other Pacific Islander"	"NHOPI"	"Male"	"M"	Suppressed	26836	Suppressed
+	"2021 "	"2021"	"45-49 years"	"45-49"	"White"	"2106-3"	"Female"	"F"	118	7367859	1.6
+	"2021 "	"2021"	"45-49 years"	"45-49"	"White"	"2106-3"	"Male"	"M"	386	7576202	5.1
+	"2021 "	"2021"	"45-49 years"	"45-49"	"More than one race"	"M"	"Female"	"F"	Suppressed	192672	Suppressed
+	"2021 "	"2021"	"45-49 years"	"45-49"	"More than one race"	"M"	"Male"	"M"	12	175028	Unreliable
+	"2021 "	"2021"	"50-54 years"	"50-54"	"American Indian or Alaska Native"	"1002-5"	"Female"	"F"	0	121669	Unreliable
+	"2021 "	"2021"	"50-54 years"	"50-54"	"American Indian or Alaska Native"	"1002-5"	"Male"	"M"	Suppressed	126185	Suppressed
+	"2021 "	"2021"	"50-54 years"	"50-54"	"Asian"	"A"	"Female"	"F"	Suppressed	708839	Suppressed
+	"2021 "	"2021"	"50-54 years"	"50-54"	"Asian"	"A"	"Male"	"M"	10	631939	Unreliable
+	"2021 "	"2021"	"50-54 years"	"50-54"	"Black or African American"	"2054-5"	"Female"	"F"	59	1436522	4.1
+	"2021 "	"2021"	"50-54 years"	"50-54"	"Black or African American"	"2054-5"	"Male"	"M"	331	1289123	25.7
+	"2021 "	"2021"	"50-54 years"	"50-54"	"Native Hawaiian or Other Pacific Islander"	"NHOPI"	"Female"	"F"	0	24155	Unreliable
+	"2021 "	"2021"	"50-54 years"	"50-54"	"Native Hawaiian or Other Pacific Islander"	"NHOPI"	"Male"	"M"	Suppressed	24593	Suppressed
+	"2021 "	"2021"	"50-54 years"	"50-54"	"White"	"2106-3"	"Female"	"F"	120	8007705	1.5
+	"2021 "	"2021"	"50-54 years"	"50-54"	"White"	"2106-3"	"Male"	"M"	325	8207232	4.0
+	"2021 "	"2021"	"50-54 years"	"50-54"	"More than one race"	"M"	"Female"	"F"	Suppressed	171834	Suppressed
+	"2021 "	"2021"	"50-54 years"	"50-54"	"More than one race"	"M"	"Male"	"M"	10	157130	Unreliable
+	"2021 "	"2021"	"55-59 years"	"55-59"	"American Indian or Alaska Native"	"1002-5"	"Female"	"F"	Suppressed	121516	Suppressed
+	"2021 "	"2021"	"55-59 years"	"55-59"	"American Indian or Alaska Native"	"1002-5"	"Male"	"M"	Suppressed	120611	Suppressed
+	"2021 "	"2021"	"55-59 years"	"55-59"	"Asian"	"A"	"Female"	"F"	Suppressed	635079	Suppressed
+	"2021 "	"2021"	"55-59 years"	"55-59"	"Asian"	"A"	"Male"	"M"	11	559028	Unreliable
+	"2021 "	"2021"	"55-59 years"	"55-59"	"Black or African American"	"2054-5"	"Female"	"F"	49	1462097	3.4
+	"2021 "	"2021"	"55-59 years"	"55-59"	"Black or African American"	"2054-5"	"Male"	"M"	253	1287992	19.6
+	"2021 "	"2021"	"55-59 years"	"55-59"	"Native Hawaiian or Other Pacific Islander"	"NHOPI"	"Female"	"F"	0	22856	Unreliable
+	"2021 "	"2021"	"55-59 years"	"55-59"	"Native Hawaiian or Other Pacific Islander"	"NHOPI"	"Male"	"M"	0	22396	Unreliable
+	"2021 "	"2021"	"55-59 years"	"55-59"	"White"	"2106-3"	"Female"	"F"	77	8539494	0.9
+	"2021 "	"2021"	"55-59 years"	"55-59"	"White"	"2106-3"	"Male"	"M"	230	8499849	2.7
+	"2021 "	"2021"	"55-59 years"	"55-59"	"More than one race"	"M"	"Female"	"F"	Suppressed	156213	Suppressed
+	"2021 "	"2021"	"55-59 years"	"55-59"	"More than one race"	"M"	"Male"	"M"	Suppressed	140183	Suppressed
+	"2021 "	"2021"	"60-64 years "	"60-64"	"American Indian or Alaska Native"	"1002-5"	"Female"	"F"	0	112084	Unreliable
+	"2021 "	"2021"	"60-64 years "	"60-64"	"American Indian or Alaska Native"	"1002-5"	"Male"	"M"	Suppressed	105673	Suppressed
+	"2021 "	"2021"	"60-64 years "	"60-64"	"Asian"	"A"	"Female"	"F"	Suppressed	577294	Suppressed
+	"2021 "	"2021"	"60-64 years "	"60-64"	"Asian"	"A"	"Male"	"M"	Suppressed	489217	Suppressed
+	"2021 "	"2021"	"60-64 years "	"60-64"	"Black or African American"	"2054-5"	"Female"	"F"	36	1377636	2.6
+	"2021 "	"2021"	"60-64 years "	"60-64"	"Black or African American"	"2054-5"	"Male"	"M"	177	1176588	15.0
+	"2021 "	"2021"	"60-64 years "	"60-64"	"Native Hawaiian or Other Pacific Islander"	"NHOPI"	"Female"	"F"	0	19527	Unreliable
+	"2021 "	"2021"	"60-64 years "	"60-64"	"Native Hawaiian or Other Pacific Islander"	"NHOPI"	"Male"	"M"	0	19325	Unreliable
+	"2021 "	"2021"	"60-64 years "	"60-64"	"White"	"2106-3"	"Female"	"F"	69	8675924	0.8
+	"2021 "	"2021"	"60-64 years "	"60-64"	"White"	"2106-3"	"Male"	"M"	170	8415987	2.0
+	"2021 "	"2021"	"60-64 years "	"60-64"	"More than one race"	"M"	"Female"	"F"	Suppressed	140026	Suppressed
+	"2021 "	"2021"	"60-64 years "	"60-64"	"More than one race"	"M"	"Male"	"M"	Suppressed	126469	Suppressed
+	"2021 "	"2021"	"65-69 years"	"65-69"	"American Indian or Alaska Native"	"1002-5"	"Female"	"F"	Suppressed	88359	Suppressed
+	"2021 "	"2021"	"65-69 years"	"65-69"	"American Indian or Alaska Native"	"1002-5"	"Male"	"M"	0	79406	Unreliable
+	"2021 "	"2021"	"65-69 years"	"65-69"	"Asian"	"A"	"Female"	"F"	Suppressed	511157	Suppressed
+	"2021 "	"2021"	"65-69 years"	"65-69"	"Asian"	"A"	"Male"	"M"	Suppressed	413326	Suppressed
+	"2021 "	"2021"	"65-69 years"	"65-69"	"Black or African American"	"2054-5"	"Female"	"F"	16	1130216	Unreliable
+	"2021 "	"2021"	"65-69 years"	"65-69"	"Black or African American"	"2054-5"	"Male"	"M"	68	896088	7.6
+	"2021 "	"2021"	"65-69 years"	"65-69"	"Native Hawaiian or Other Pacific Islander"	"NHOPI"	"Female"	"F"	0	15481	Unreliable
+	"2021 "	"2021"	"65-69 years"	"65-69"	"Native Hawaiian or Other Pacific Islander"	"NHOPI"	"Male"	"M"	Suppressed	14113	Suppressed
+	"2021 "	"2021"	"65-69 years"	"65-69"	"White"	"2106-3"	"Female"	"F"	48	7791009	0.6
+	"2021 "	"2021"	"65-69 years"	"65-69"	"White"	"2106-3"	"Male"	"M"	100	7248869	1.4
+	"2021 "	"2021"	"65-69 years"	"65-69"	"More than one race"	"M"	"Female"	"F"	Suppressed	109885	Suppressed
+	"2021 "	"2021"	"65-69 years"	"65-69"	"More than one race"	"M"	"Male"	"M"	Suppressed	96411	Suppressed
+	"2021 "	"2021"	"70-74 years"	"70-74"	"American Indian or Alaska Native"	"1002-5"	"Female"	"F"	Suppressed	65161	Suppressed
+	"2021 "	"2021"	"70-74 years"	"70-74"	"American Indian or Alaska Native"	"1002-5"	"Male"	"M"	Suppressed	57686	Suppressed
+	"2021 "	"2021"	"70-74 years"	"70-74"	"Asian"	"A"	"Female"	"F"	Suppressed	414507	Suppressed
+	"2021 "	"2021"	"70-74 years"	"70-74"	"Asian"	"A"	"Male"	"M"	Suppressed	324293	Suppressed
+	"2021 "	"2021"	"70-74 years"	"70-74"	"Black or African American"	"2054-5"	"Female"	"F"	12	866856	Unreliable
+	"2021 "	"2021"	"70-74 years"	"70-74"	"Black or African American"	"2054-5"	"Male"	"M"	39	638956	6.1
+	"2021 "	"2021"	"70-74 years"	"70-74"	"Native Hawaiian or Other Pacific Islander"	"NHOPI"	"Female"	"F"	0	11365	Unreliable
+	"2021 "	"2021"	"70-74 years"	"70-74"	"Native Hawaiian or Other Pacific Islander"	"NHOPI"	"Male"	"M"	0	10519	Unreliable
+	"2021 "	"2021"	"70-74 years"	"70-74"	"White"	"2106-3"	"Female"	"F"	49	6711197	0.7
+	"2021 "	"2021"	"70-74 years"	"70-74"	"White"	"2106-3"	"Male"	"M"	62	6019633	1.0
+	"2021 "	"2021"	"70-74 years"	"70-74"	"More than one race"	"M"	"Female"	"F"	Suppressed	81843	Suppressed
+	"2021 "	"2021"	"70-74 years"	"70-74"	"More than one race"	"M"	"Male"	"M"	0	69786	Unreliable
+	"2021 "	"2021"	"75-79 years"	"75-79"	"American Indian or Alaska Native"	"1002-5"	"Female"	"F"	0	39965	Unreliable
+	"2021 "	"2021"	"75-79 years"	"75-79"	"American Indian or Alaska Native"	"1002-5"	"Male"	"M"	0	33335	Unreliable
+	"2021 "	"2021"	"75-79 years"	"75-79"	"Asian"	"A"	"Female"	"F"	Suppressed	260434	Suppressed
+	"2021 "	"2021"	"75-79 years"	"75-79"	"Asian"	"A"	"Male"	"M"	Suppressed	205668	Suppressed
+	"2021 "	"2021"	"75-79 years"	"75-79"	"Black or African American"	"2054-5"	"Female"	"F"	Suppressed	531991	Suppressed
+	"2021 "	"2021"	"75-79 years"	"75-79"	"Black or African American"	"2054-5"	"Male"	"M"	12	359116	Unreliable
+	"2021 "	"2021"	"75-79 years"	"75-79"	"Native Hawaiian or Other Pacific Islander"	"NHOPI"	"Female"	"F"	0	7065	Unreliable
+	"2021 "	"2021"	"75-79 years"	"75-79"	"Native Hawaiian or Other Pacific Islander"	"NHOPI"	"Male"	"M"	0	6275	Unreliable
+	"2021 "	"2021"	"75-79 years"	"75-79"	"White"	"2106-3"	"Female"	"F"	25	4540883	0.6
+	"2021 "	"2021"	"75-79 years"	"75-79"	"White"	"2106-3"	"Male"	"M"	31	3826261	0.8
+	"2021 "	"2021"	"75-79 years"	"75-79"	"More than one race"	"M"	"Female"	"F"	0	52021	Unreliable
+	"2021 "	"2021"	"75-79 years"	"75-79"	"More than one race"	"M"	"Male"	"M"	0	41755	Unreliable
+	"2021 "	"2021"	"80-84 years"	"80-84"	"American Indian or Alaska Native"	"1002-5"	"Female"	"F"	0	25116	Unreliable
+	"2021 "	"2021"	"80-84 years"	"80-84"	"American Indian or Alaska Native"	"1002-5"	"Male"	"M"	0	19363	Unreliable
+	"2021 "	"2021"	"80-84 years"	"80-84"	"Asian"	"A"	"Female"	"F"	0	172981	Unreliable
+	"2021 "	"2021"	"80-84 years"	"80-84"	"Asian"	"A"	"Male"	"M"	0	133594	Unreliable
+	"2021 "	"2021"	"80-84 years"	"80-84"	"Black or African American"	"2054-5"	"Female"	"F"	Suppressed	349804	Suppressed
+	"2021 "	"2021"	"80-84 years"	"80-84"	"Black or African American"	"2054-5"	"Male"	"M"	Suppressed	209123	Suppressed
+	"2021 "	"2021"	"80-84 years"	"80-84"	"Native Hawaiian or Other Pacific Islander"	"NHOPI"	"Female"	"F"	0	4438	Unreliable
+	"2021 "	"2021"	"80-84 years"	"80-84"	"Native Hawaiian or Other Pacific Islander"	"NHOPI"	"Male"	"M"	0	3548	Unreliable
+	"2021 "	"2021"	"80-84 years"	"80-84"	"White"	"2106-3"	"Female"	"F"	19	3020011	Unreliable
+	"2021 "	"2021"	"80-84 years"	"80-84"	"White"	"2106-3"	"Male"	"M"	18	2305725	Unreliable
+	"2021 "	"2021"	"80-84 years"	"80-84"	"More than one race"	"M"	"Female"	"F"	0	32852	Unreliable
+	"2021 "	"2021"	"80-84 years"	"80-84"	"More than one race"	"M"	"Male"	"M"	0	24751	Unreliable
+	"2021 "	"2021"	"85-89 years"	"85-89"	"American Indian or Alaska Native"	"1002-5"	"Female"	"F"	0	Not Applicable	Not Applicable
+	"2021 "	"2021"	"85-89 years"	"85-89"	"American Indian or Alaska Native"	"1002-5"	"Male"	"M"	0	Not Applicable	Not Applicable
+	"2021 "	"2021"	"85-89 years"	"85-89"	"Asian"	"A"	"Female"	"F"	Suppressed	Not Applicable	Not Applicable
+	"2021 "	"2021"	"85-89 years"	"85-89"	"Asian"	"A"	"Male"	"M"	0	Not Applicable	Not Applicable
+	"2021 "	"2021"	"85-89 years"	"85-89"	"Black or African American"	"2054-5"	"Female"	"F"	Suppressed	Not Applicable	Not Applicable
+	"2021 "	"2021"	"85-89 years"	"85-89"	"Black or African American"	"2054-5"	"Male"	"M"	Suppressed	Not Applicable	Not Applicable
+	"2021 "	"2021"	"85-89 years"	"85-89"	"Native Hawaiian or Other Pacific Islander"	"NHOPI"	"Female"	"F"	0	Not Applicable	Not Applicable
+	"2021 "	"2021"	"85-89 years"	"85-89"	"Native Hawaiian or Other Pacific Islander"	"NHOPI"	"Male"	"M"	0	Not Applicable	Not Applicable
+	"2021 "	"2021"	"85-89 years"	"85-89"	"White"	"2106-3"	"Female"	"F"	21	Not Applicable	Not Applicable
+	"2021 "	"2021"	"85-89 years"	"85-89"	"White"	"2106-3"	"Male"	"M"	Suppressed	Not Applicable	Not Applicable
+	"2021 "	"2021"	"85-89 years"	"85-89"	"More than one race"	"M"	"Female"	"F"	0	Not Applicable	Not Applicable
+	"2021 "	"2021"	"85-89 years"	"85-89"	"More than one race"	"M"	"Male"	"M"	0	Not Applicable	Not Applicable
+	"2021 "	"2021"	"90-94 years"	"90-94"	"American Indian or Alaska Native"	"1002-5"	"Female"	"F"	0	Not Applicable	Not Applicable
+	"2021 "	"2021"	"90-94 years"	"90-94"	"American Indian or Alaska Native"	"1002-5"	"Male"	"M"	0	Not Applicable	Not Applicable
+	"2021 "	"2021"	"90-94 years"	"90-94"	"Asian"	"A"	"Female"	"F"	0	Not Applicable	Not Applicable
+	"2021 "	"2021"	"90-94 years"	"90-94"	"Asian"	"A"	"Male"	"M"	0	Not Applicable	Not Applicable
+	"2021 "	"2021"	"90-94 years"	"90-94"	"Black or African American"	"2054-5"	"Female"	"F"	Suppressed	Not Applicable	Not Applicable
+	"2021 "	"2021"	"90-94 years"	"90-94"	"Black or African American"	"2054-5"	"Male"	"M"	0	Not Applicable	Not Applicable
+	"2021 "	"2021"	"90-94 years"	"90-94"	"Native Hawaiian or Other Pacific Islander"	"NHOPI"	"Female"	"F"	0	Not Applicable	Not Applicable
+	"2021 "	"2021"	"90-94 years"	"90-94"	"Native Hawaiian or Other Pacific Islander"	"NHOPI"	"Male"	"M"	0	Not Applicable	Not Applicable
+	"2021 "	"2021"	"90-94 years"	"90-94"	"White"	"2106-3"	"Female"	"F"	Suppressed	Not Applicable	Not Applicable
+	"2021 "	"2021"	"90-94 years"	"90-94"	"White"	"2106-3"	"Male"	"M"	Suppressed	Not Applicable	Not Applicable
+	"2021 "	"2021"	"90-94 years"	"90-94"	"More than one race"	"M"	"Female"	"F"	0	Not Applicable	Not Applicable
+	"2021 "	"2021"	"90-94 years"	"90-94"	"More than one race"	"M"	"Male"	"M"	0	Not Applicable	Not Applicable
+	"2021 "	"2021"	"95-99 years"	"95-99"	"American Indian or Alaska Native"	"1002-5"	"Female"	"F"	0	Not Applicable	Not Applicable
+	"2021 "	"2021"	"95-99 years"	"95-99"	"American Indian or Alaska Native"	"1002-5"	"Male"	"M"	0	Not Applicable	Not Applicable
+	"2021 "	"2021"	"95-99 years"	"95-99"	"Asian"	"A"	"Female"	"F"	0	Not Applicable	Not Applicable
+	"2021 "	"2021"	"95-99 years"	"95-99"	"Asian"	"A"	"Male"	"M"	0	Not Applicable	Not Applicable
+	"2021 "	"2021"	"95-99 years"	"95-99"	"Black or African American"	"2054-5"	"Female"	"F"	0	Not Applicable	Not Applicable
+	"2021 "	"2021"	"95-99 years"	"95-99"	"Black or African American"	"2054-5"	"Male"	"M"	0	Not Applicable	Not Applicable
+	"2021 "	"2021"	"95-99 years"	"95-99"	"Native Hawaiian or Other Pacific Islander"	"NHOPI"	"Female"	"F"	0	Not Applicable	Not Applicable
+	"2021 "	"2021"	"95-99 years"	"95-99"	"Native Hawaiian or Other Pacific Islander"	"NHOPI"	"Male"	"M"	0	Not Applicable	Not Applicable
+	"2021 "	"2021"	"95-99 years"	"95-99"	"White"	"2106-3"	"Female"	"F"	Suppressed	Not Applicable	Not Applicable
+	"2021 "	"2021"	"95-99 years"	"95-99"	"White"	"2106-3"	"Male"	"M"	Suppressed	Not Applicable	Not Applicable
+	"2021 "	"2021"	"95-99 years"	"95-99"	"More than one race"	"M"	"Female"	"F"	0	Not Applicable	Not Applicable
+	"2021 "	"2021"	"95-99 years"	"95-99"	"More than one race"	"M"	"Male"	"M"	0	Not Applicable	Not Applicable
+	"2021 "	"2021"	"100+ years"	"100+"	"American Indian or Alaska Native"	"1002-5"	"Female"	"F"	0	Not Applicable	Not Applicable
+	"2021 "	"2021"	"100+ years"	"100+"	"American Indian or Alaska Native"	"1002-5"	"Male"	"M"	0	Not Applicable	Not Applicable
+	"2021 "	"2021"	"100+ years"	"100+"	"Asian"	"A"	"Female"	"F"	0	Not Applicable	Not Applicable
+	"2021 "	"2021"	"100+ years"	"100+"	"Asian"	"A"	"Male"	"M"	0	Not Applicable	Not Applicable
+	"2021 "	"2021"	"100+ years"	"100+"	"Black or African American"	"2054-5"	"Female"	"F"	0	Not Applicable	Not Applicable
+	"2021 "	"2021"	"100+ years"	"100+"	"Black or African American"	"2054-5"	"Male"	"M"	0	Not Applicable	Not Applicable
+	"2021 "	"2021"	"100+ years"	"100+"	"Native Hawaiian or Other Pacific Islander"	"NHOPI"	"Female"	"F"	0	Not Applicable	Not Applicable
+	"2021 "	"2021"	"100+ years"	"100+"	"Native Hawaiian or Other Pacific Islander"	"NHOPI"	"Male"	"M"	0	Not Applicable	Not Applicable
+	"2021 "	"2021"	"100+ years"	"100+"	"White"	"2106-3"	"Female"	"F"	0	Not Applicable	Not Applicable
+	"2021 "	"2021"	"100+ years"	"100+"	"White"	"2106-3"	"Male"	"M"	0	Not Applicable	Not Applicable
+	"2021 "	"2021"	"100+ years"	"100+"	"More than one race"	"M"	"Female"	"F"	0	Not Applicable	Not Applicable
+	"2021 "	"2021"	"100+ years"	"100+"	"More than one race"	"M"	"Male"	"M"	0	Not Applicable	Not Applicable
+	"2021 "	"2021"	"Not Stated"	"NS"	"American Indian or Alaska Native"	"1002-5"	"Female"	"F"	0	Not Applicable	Not Applicable
+	"2021 "	"2021"	"Not Stated"	"NS"	"American Indian or Alaska Native"	"1002-5"	"Male"	"M"	0	Not Applicable	Not Applicable
+	"2021 "	"2021"	"Not Stated"	"NS"	"Asian"	"A"	"Female"	"F"	0	Not Applicable	Not Applicable
+	"2021 "	"2021"	"Not Stated"	"NS"	"Asian"	"A"	"Male"	"M"	0	Not Applicable	Not Applicable
+	"2021 "	"2021"	"Not Stated"	"NS"	"Black or African American"	"2054-5"	"Female"	"F"	0	Not Applicable	Not Applicable
+	"2021 "	"2021"	"Not Stated"	"NS"	"Black or African American"	"2054-5"	"Male"	"M"	0	Not Applicable	Not Applicable
+	"2021 "	"2021"	"Not Stated"	"NS"	"Native Hawaiian or Other Pacific Islander"	"NHOPI"	"Female"	"F"	0	Not Applicable	Not Applicable
+	"2021 "	"2021"	"Not Stated"	"NS"	"Native Hawaiian or Other Pacific Islander"	"NHOPI"	"Male"	"M"	0	Not Applicable	Not Applicable
+	"2021 "	"2021"	"Not Stated"	"NS"	"White"	"2106-3"	"Female"	"F"	0	Not Applicable	Not Applicable
+	"2021 "	"2021"	"Not Stated"	"NS"	"White"	"2106-3"	"Male"	"M"	0	Not Applicable	Not Applicable
+	"2021 "	"2021"	"Not Stated"	"NS"	"More than one race"	"M"	"Female"	"F"	0	Not Applicable	Not Applicable
+	"2021 "	"2021"	"Not Stated"	"NS"	"More than one race"	"M"	"Male"	"M"	0	Not Applicable	Not Applicable
+"---"
+"Dataset: Underlying Cause of Death, 2018-2021, Single Race"
+"Query Parameters:"
+"Injury Intent: Homicide"
+"Injury Mechanism & All Other Leading Causes: Firearm"
+"Group By: Year; Five-Year Age Groups; Single Race 6; Gender"
+"Show Totals: Disabled"
+"Show Zero Values: True"
+"Show Suppressed: True"
+"Calculate Rates Per: 100,000"
+"Rate Options: Default intercensal populations for years 2001-2009 (except Infant Age Groups)"
+"---"
+"Help: See http://wonder.cdc.gov/wonder/help/ucd-expanded.html for more information."
+"---"
+"Query Date: Jan 31, 2024 3:22:38 PM"
+"---"
+"Suggested Citation: Centers for Disease Control and Prevention, National Center for Health Statistics. National Vital Statistics"
+"System, Mortality 2018-2021 on CDC WONDER Online Database, released in 2021. Data are from the Multiple Cause of Death Files,"
+"2018-2021, as compiled from data provided by the 57 vital statistics jurisdictions through the Vital Statistics Cooperative"
+"Program. Accessed at http://wonder.cdc.gov/ucd-icd10-expanded.html on Jan 31, 2024 3:22:38 PM"
+"---"
+Messages:
+"1. Totals are not available for these results due to suppression constraints. More Information:"
+"http://wonder.cdc.gov/wonder/help/faq.html#Privacy."
+"---"
+Caveats:
+"1. Population and rates are labeled 'Not Applicable' when they include a subset of ages 85-100+ because populations are not"
+"available for those ages. More information: http://wonder.cdc.gov/wonder/help/ucd-expanded.html#Ages 85-100."
+"2. Data are Suppressed when the data meet the criteria for confidentiality constraints. More information:"
+"http://wonder.cdc.gov/wonder/help/ucd-expanded.html#Assurance of Confidentiality."
+"3. Death rates are flagged as Unreliable when the rate is calculated with a numerator of 20 or less. More information:"
+"http://wonder.cdc.gov/wonder/help/ucd-expanded.html#Unreliable."
+"4. Deaths of persons with Age ""Not Stated"" are included in ""All"" counts and rates, but are not distributed among age groups,"
+"so are not included in age-specific counts, age-specific rates or in any age-adjusted rates. More information:"
+"http://wonder.cdc.gov/wonder/help/ucd-expanded.html#Not Stated."
+"5. The population figures for years 2021 are single-race estimates of the July 1 resident population, based on the Blended Base"
+"produced by the US Census Bureau in lieu of the April 1, 2020 decennial population count, from the Vintage 2021 postcensal"
+"series released by the Census Bureau on June 30, 2022. The population figures for year 2020 are single-race estimates of the"
+"July 1 resident population, from the Vintage 2020 postcensal series based on April 2010 Census, released by the Census Bureau on"
+"July 27, 2021. The population figures for year 2019 are single-race estimates of the July 1 resident population, from the"
+"Vintage 2019 postcensal series based on April 2010 Census, released by the Census Bureau on June 25, 2020. The population"
+"figures for year 2018 are single-race estimates of the July 1 resident population, from the Vintage 2018 postcensal series based"
+"on April 2010 Census, released by the Census Bureau on June 20, 2019. More information:"
+"http://wonder.cdc.gov/wonder/help/ucd-expanded.html#Population Data."
+"6. The population figures used in the calculation of death rates for the age group 'under 1 year' are the estimates of the"
+"resident population that is under one year of age. More information: http://wonder.cdc.gov/wonder/help/ucd-expanded.html#Age"
+"Group."

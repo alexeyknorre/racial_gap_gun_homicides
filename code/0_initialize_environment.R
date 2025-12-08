@@ -1,0 +1,22 @@
+# No group_by/summarize friendly warnings
+options(dplyr.summarise.inform = FALSE)
+
+# Pacman for packages install/load
+if(!require("pacman",quietly = T)){
+  install.packages("pacman")
+  library(pacman)
+}
+p_load(char = c("dplyr",
+                "tidyr",
+                "ggplot2",
+                "ggpubr",
+                "cowplot",
+                "knitr",
+                "kableExtra"))
+
+# Create folders if they are not there
+invisible(lapply(c("results",
+         "intermediate_data"),
+       \(x) {if (!dir.exists(x)) {dir.create(x)}}))
+
+
