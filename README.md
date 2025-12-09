@@ -31,7 +31,7 @@ This will create folders `intermediate_data` and `results`, prepare the data, an
 We downloaded raw datasets on firearm homicide deaths and underlying population from [CDC WONDER](https://wonder.cdc.gov) and stored them in /raw_data folder. Specifically, we queried Compressed Mortality (1979-1998), Compressed Mortality (1999-2016), Underlying Cause of Death (1999-2020), Underlying Cause of Death (1999-2020), Underlying Cause of Death (2018-2023, single-race categories), broken down by year, age group, sex, and race. In our queries, we requested only those deaths that are classified as "Homicide" for Injury Intent and "Firearm" for Injury Mechanism.
 
 ## Structure of repository
-
+``` bash
 ├── code
 │   ├── !master_script.R # Set up working dir, execute script below 
 │   ├── 0_initialize_environment.R # Install/load packages, create folders
@@ -44,3 +44,4 @@ We downloaded raw datasets on firearm homicide deaths and underlying population 
 │   ├── Underlying Cause of Death, 1999-2020.txt
 │   └── Underlying Cause of Death, 2018-2023, Single Race.txt
 └── README.md
+```
