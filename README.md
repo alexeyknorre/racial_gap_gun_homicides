@@ -6,25 +6,20 @@ The replication package includes R scripts that generate the analytical dataset 
 
 ## Quick Start
 
-1.  Download the repository
+### Within R/RStudio
 
-<!-- -->
+Open R and execute these lines. This will download ZIP-archive with this repository to your computer, unzip it, and run the code. The code creates folders `intermediate_data` and `results`, prepares the data, and analyzes and saves the figures and the table. Make sure your working directory is the place you want to unpack this repo.
 
-a)  Scroll up, find and click green button `<>Code` -\> `Download ZIP`
-b)  Alternatively, run in R:
-
-```         
+``` r         
 download.file(url = "https://github.com/alexeyknorre/racial_gap_gun_homicides/archive/master.zip", destfile = "replication_package_racial_gap_gun_homicides.zip")
 unzip(zipfile = "replication_package_racial_gap_gun_homicides.zip")
+source("racial_gap_gun_homicides-main/code/!master_script.R")
 ```
 
-2.  Run `!master_file.R` within /code folder:
+### Manually
 
-```         
-source("code/!master_script.R")
-```
-
-This will create folders `intermediate_data` and `results`, prepare the data, and analyze and save the figures and the table.
+1.  Download the repository: scroll up, find and click green button `<>Code` -\> `Download ZIP`. Download and unzip.
+2.  Run `!master_file.R` within /code folder.
 
 ## Underlying data
 
@@ -33,7 +28,7 @@ We downloaded raw datasets on firearm homicide deaths and underlying population 
 ## Structure of repository
 ``` bash
 ├── code
-│   ├── !master_script.R # Set up working dir, execute script below 
+│   ├── !master_script.R # Set up working dir, execute scripts below 
 │   ├── 0_initialize_environment.R # Install/load packages, create folders
 │   ├── 1_prepare_data.R # Process WONDER data and save as .csv in /intermediate_data
 │   ├── 2_mortality_by_groups.R # Calculate mortality ratios and create figures

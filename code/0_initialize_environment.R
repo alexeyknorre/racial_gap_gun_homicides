@@ -10,6 +10,7 @@ p_load(char = c("dplyr",
                 "tidyr",
                 "ggplot2",
                 "ggpubr",
+                "janitor",
                 "cowplot",
                 "knitr",
                 "kableExtra"))
