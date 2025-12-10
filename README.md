@@ -2,7 +2,7 @@
 
 ## Overview
 
-The replication package includes R scripts that generate the analytical dataset and conduct analyses of firearm mortality by sex, age, race, and year based on CDC WONDER data.
+The replication package includes R scripts that generate the analytical dataset and conduct analyses of firearm mortality by sex, age, race, and year based on CDC WONDER data. You would need a recent R (~4.5).
 
 ## Quick Start
 

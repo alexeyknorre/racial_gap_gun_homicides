@@ -6,7 +6,8 @@ if(!require("pacman",quietly = T)){
   install.packages("pacman")
   library(pacman)
 }
-p_load(char = c("dplyr",
+p_load(char = c("callr",
+                "dplyr",
                 "tidyr",
                 "ggplot2",
                 "ggpubr",
